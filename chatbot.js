@@ -98,7 +98,7 @@
 
     // ── VALUES ──
     { q: ["values","great values","what do you stand for","principles","culture","mission"],
-      a: "Our GREAT Values guide everything we do:\n\n**G** — Grace-Centered Giving (Malasakit). Compassion for every listener.\n**R** — Resolute Resilience (Grit). Criticism fuels growth. Doubt becomes determination.\n**E** — Extraordinary Excellence. Precision, passion, impact. Every engagement.\n**A** — Authentic Compassionate Action (Integrity). Truth without performance.\n**T** — Transformational Impact (Purpose). Not entertainment. Transformation.\n\nThe Standard: Real leaders ACT — Accountable, Committed, Transparent.",
+      a: "Our GREATS guide everything we do:\n\n**G** — Grace-Centered Giving (Malasakit). Compassion for every listener.\n**R** — Resolute Resilience (Grit). Criticism fuels growth. Doubt becomes determination.\n**E** — Extraordinary Excellence. Precision, passion, impact. Every engagement.\n**A** — Authentic Compassionate Action (Integrity). Truth without performance.\n**T** — Transformational Impact (Purpose). Not entertainment. Transformation.\n**S** - Sense of Humor. Even at a roadblock, heavy loads get lighter when we smile together.\n\nThe Standard: Real leaders ACT — Accountable, Committed, Transparent.",
       cat: "values" },
 
     // ── PRICING / ENGAGEMENT ──

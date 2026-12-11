@@ -1100,13 +1100,14 @@ get_header();
 <!-- GREAT VALUES -->
 <div class="values-strip">
   <div class="values-inner reveal">
-    <div class="values-label">Our GREAT Values: What We Stand For</div>
+    <div class="values-label">Our GREATS: What We Stand For</div>
     <div class="values-grid">
       <div class="value-item"><div class="value-letter">G</div><div class="value-name">Grace</div><div class="value-full">Grace-Centered Giving</div></div>
       <div class="value-item"><div class="value-letter">R</div><div class="value-name">Resilience</div><div class="value-full">Resolute Resilience</div></div>
       <div class="value-item"><div class="value-letter">E</div><div class="value-name">Excellence</div><div class="value-full">Extraordinary Excellence</div></div>
       <div class="value-item"><div class="value-letter">A</div><div class="value-name">Action</div><div class="value-full">Authentic Compassionate Action</div></div>
       <div class="value-item"><div class="value-letter">T</div><div class="value-name">Transformation</div><div class="value-full">Transformational Impact</div></div>
+      <div class="value-item"><div class="value-letter">S</div><div class="value-name">Humor</div><div class="value-full">Sense of Humor</div></div>
     </div>
   </div>
 </div>

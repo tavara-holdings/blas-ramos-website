@@ -1720,10 +1720,10 @@
   }
 
   .values-grid {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
     gap: 0;
-    flex-wrap: wrap;
   }
 
   .value-item {
@@ -1741,6 +1741,7 @@
   }
 
   .value-item:last-child::after { display: none; }
+  .value-item:nth-child(3n)::after { display: none; }
 
   .value-letter {
     font-family: 'Playfair Display', serif;
@@ -1854,7 +1855,7 @@
   @media (max-width: 768px) {
     .opxis-phases { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
     .opxis-phases::before { display: none; }
-    .values-grid { flex-direction: column; align-items: center; }
+    .values-grid { grid-template-columns: 1fr; }
     .value-item::after { display: none; }
     .value-item { padding: 1rem 2rem; }
     .founding { padding: 4rem 1.5rem; }
@@ -3880,13 +3881,14 @@ function filterDoor(filter, clickedBtn) {
 <!-- GREAT VALUES -->
 <div class="values-strip">
   <div class="values-inner reveal">
-    <div class="values-label">Our GREAT Values: What We Stand For</div>
+    <div class="values-label">Our GREATS: What We Stand For</div>
     <div class="values-grid">
       <div class="value-item"><div class="value-letter">G</div><div class="value-name">Grace</div><div class="value-full">Grace-Centered Giving</div></div>
       <div class="value-item"><div class="value-letter">R</div><div class="value-name">Resilience</div><div class="value-full">Resolute Resilience</div></div>
       <div class="value-item"><div class="value-letter">E</div><div class="value-name">Excellence</div><div class="value-full">Extraordinary Excellence</div></div>
       <div class="value-item"><div class="value-letter">A</div><div class="value-name">Action</div><div class="value-full">Authentic Compassionate Action</div></div>
       <div class="value-item"><div class="value-letter">T</div><div class="value-name">Transformation</div><div class="value-full">Transformational Impact</div></div>
+      <div class="value-item"><div class="value-letter">S</div><div class="value-name">Humor</div><div class="value-full">Sense of Humor</div></div>
     </div>
   </div>
 </div>

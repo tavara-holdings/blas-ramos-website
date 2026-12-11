@@ -1604,10 +1604,10 @@ Tested up to: 6.4
   }
 
   .values-grid {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
     gap: 0;
-    flex-wrap: wrap;
   }
 
   .value-item {
@@ -1625,6 +1625,7 @@ Tested up to: 6.4
   }
 
   .value-item:last-child::after { display: none; }
+  .value-item:nth-child(3n)::after { display: none; }
 
   .value-letter {
     font-family: 'Playfair Display', serif;
@@ -1738,7 +1739,7 @@ Tested up to: 6.4
   @media (max-width: 768px) {
     .opxis-phases { grid-template-columns: repeat(2, 1fr); gap: 2rem; }
     .opxis-phases::before { display: none; }
-    .values-grid { flex-direction: column; align-items: center; }
+    .values-grid { grid-template-columns: 1fr; }
     .value-item::after { display: none; }
     .value-item { padding: 1rem 2rem; }
     .founding { padding: 4rem 1.5rem; }
