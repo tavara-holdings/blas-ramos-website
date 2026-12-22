@@ -115,7 +115,7 @@
   function check() {
     if (checked) return; checked = true;
     fetch('/api/amos/').then(function (r) { return r.ok ? r.json() : {}; }).then(function (x) {
-      if (!x.live) return; live = true; inp.placeholder = 'Tell me what you need'; note.textContent = 'AMOS is an AI and can make mistakes. Please do not share private details.';
+      if (!x.live) return; live = true; inp.placeholder = 'Tell me what you need'; rich(note, 'AMOS is an AI and can make mistakes. Please do not share private details. [Privacy](/privacy/)');
     }).catch(function () {});
   }
   function set(on) {

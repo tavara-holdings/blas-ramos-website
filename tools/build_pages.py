@@ -352,8 +352,15 @@ def main():
             sys.exit("%s: related page %s does not exist" % (path, story["related"]))
         out[path + "/index.html"] = story_page(story, stories, linked, programs, template)
         urls.append((path + "/", story["updated"]))
+    out["privacy/index.html"] = shell(
+        template, programs, (ROOT / "tools/privacy.html").read_text(encoding="utf-8"), title="Privacy · BLAS RAMOS",
+        description="What blasramos.com collects, why, and who handles it.", url=SITE + "/privacy/", og_type="website",
+        og_image=SITE + "/images/speaker/blas-ramos-leadership-speaker.jpg", og_width=800, og_height=1077,
+        og_alt="Portrait of BLAS RAMOS, professional speaker", twitter_card="summary",
+        jsonld=scripts([crumbs(("Privacy", SITE + "/privacy/"))]))
+    urls.append(("privacy/", "2026-12-23"))
     for path in urls:
-        if '"/%s"' % path[0] not in home:
+        if '"/%s"'  % path[0] not in home:
             sys.exit("index.html has no link to /" + path[0])
     marks = "  <!-- built by tools/build_pages.py -->\n", "  <!-- end built -->\n"
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
