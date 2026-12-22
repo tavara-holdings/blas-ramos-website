@@ -83,8 +83,10 @@
     t.replace(/\u2014/g, ',').split(/(\[[^\]]+\]\([^)\s]+\))/).forEach(function (p) {
       var m = p.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
       if (!m) { node.appendChild(document.createTextNode(p.replace(/\*\*/g, ''))); return; }
-      var u = m[2].replace(/^https:\/\/blasramos\.com/, '');
-      node.appendChild(/^(\/(?!\/)|mailto:)/.test(u) ? el('a', { href: u }, [m[1]]) : document.createTextNode(m[1]));
+      var u = null;
+      try { u = new URL(m[2].replace(/^https:\/\/blasramos\.com(?=\/|$)/, ''), location.origin); } catch (e) {}
+      var ok = u && (u.origin === location.origin ? u.pathname + u.search + u.hash : m[2] === 'mailto:' + MAIL && m[2]);
+      node.appendChild(ok ? el('a', { href: ok }, [m[1]]) : document.createTextNode(m[1]));
     });
   }
   function prepared(q) {
