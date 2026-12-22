@@ -1,0 +1,83 @@
+{
+  "order": 4,
+  "slug": "shifting-gears",
+  "name": "Shifting Gears",
+  "tagline": "Starting Your Second Drive",
+  "topic": "A career change and career shift program",
+  "kicker": "Career Change • Career Shift",
+  "book_value": "Shifting Gears",
+  "title": "Shifting Gears: Career Change Program · BLAS RAMOS",
+  "description": "A career change and career shift program by BLAS RAMOS. Shift stalled, fearful career thinking toward direction, drive and dignity.",
+  "service_type": "Career change program",
+  "audience": "Professionals facing a career change or a career shift",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Shifting Gears: Starting Your Second Drive is a program by BLAS RAMOS for professionals facing a career change or a career shift. It moves them from stalled, fearful career thinking toward direction, drive and dignity.",
+  "facts": [
+    [
+      "For",
+      "Professionals facing a career change or a career shift"
+    ],
+    [
+      "Topics",
+      "Career change, coaching and people development"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What problem does it work on?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Stuck careers drain retention. Shift stalled, fearful career thinking toward direction, drive and dignity, and grow talent in-house."
+        }
+      ]
+    },
+    {
+      "heading": "Why does BLAS RAMOS teach this?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "His first job was driving a taxi. Eight times in his career he had to start over. Today he is the Founder & Chief Visionary Officer of TAVARA HOLDINGS."
+        },
+        {
+          "type": "quote",
+          "text": "Eight times I had to start over. I didn't study transformation. I survived it. Now I build it.",
+          "by": "BLAS RAMOS"
+        },
+        {
+          "type": "p",
+          "text": "Read the story in his Diary: [From Pavement to Platform](/#diary-from-pavement-to-platform)."
+        }
+      ]
+    },
+    {
+      "heading": "What session formats does BLAS RAMOS offer?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Shifting Gears for individuals or for companies?",
+      "a": "It is for professionals facing a career change or a career shift. Companies can use it to grow talent in-house."
+    },
+    {
+      "q": "How do I book Shifting Gears, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."
+    }
+  ]
+}
