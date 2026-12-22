@@ -96,7 +96,8 @@
   }
   function ask(q) {
     turns.push({ role: 'user', content: q });
-    if (!live) { var a = prepared(q); if (a) turns.push({ role: 'assistant', content: a }); return; }
+    // someone in danger always gets the same careful answer at once
+    if (!live || find(q) === 'crisis') { var a = prepared(q); if (a) turns.push({ role: 'assistant', content: a }); return; }
     busy = true; var got = '', m = el('div', { className: 'amos-m amos-w' }, ['One moment...']); log.appendChild(m); log.scrollTop = log.scrollHeight;
     fetch('/api/amos/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: turns.slice(-11), page: location.pathname }) }).then(function (r) {
       if (!r.ok || !r.body) throw new Error(r.status);
@@ -110,6 +111,7 @@
   function me(t) { log.appendChild(el('div', { className: 'amos-m amos-u' }, [t])); }
   function find(q) {
     if (/suicid|kill myself|end my life|hurt myself|want to die|magpakamatay|ayoko na mabuhay/i.test(q)) return 'crisis';
+    if (/\b(who|what) are you\b|\bare you (an? )?(ai|bot|robot|human|person|real)\b/i.test(q)) return 'me';
     var w = q.toLowerCase().replace(/[^a-z0-9\u00f1 ]/g, ' ').split(/\s+/), best = null, top = 0;
     // general words count less, so "how much is the leadership talk" reaches fees
     var weak = /^(who|you|your|about|talk|blas|ramos|day|change|team|teams|leader|leadership|company|ai|speaker|experience|name|read|full|half|training|philippines|job|person|real)$/;

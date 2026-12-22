@@ -8,7 +8,7 @@ def text(path):
     s = re.sub(r'<!--.*?-->', ' ', s, flags=re.S)
     return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', s)).split())
 parts = ['# Site index\n' + open('llms.txt', encoding='utf-8').read(), '# Page /\n' + text('index.html')]
-for f in sorted(glob.glob('programs/*/index.html') + glob.glob('services/*/index.html')):  # Diary stories: titles and summaries come from llms.txt; full text would triple the cost per chat):
+for f in sorted(glob.glob('programs/*/index.html') + glob.glob('services/*/index.html') + ['privacy/index.html']):  # Diary stories: titles and summaries come from llms.txt; full text would triple the cost per chat):
     parts.append('# Page /' + f[:-len('index.html')] + '\n' + text(f))
 body = '\n\n'.join(parts)
 open('api/_knowledge.js', 'w', encoding='utf-8').write('// Built by tools/build_amos_knowledge.py. Do not edit.\nexport default ' + json.dumps(body, ensure_ascii=False) + ';\n')
