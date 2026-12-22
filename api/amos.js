@@ -44,8 +44,13 @@ export async function POST(request) {
   if (!process.env.ANTHROPIC_API_KEY) return json({ error: 'offline' }, 503);
   if (!allowed(request.headers.get('origin'))) return json({ error: 'origin' }, 403);
   if (limited((request.headers.get('x-forwarded-for') || 'unknown').split(',')[0].trim())) return json({ error: 'busy' }, 429);
-  let messages;
-  try { messages = clean((await request.json()).messages); } catch { messages = null; }
+  let messages, page = '';
+  try {
+    const body = await request.json();
+    messages = clean(body.messages);
+    // only a real page of this site is passed on, never free text
+    if (/^\/(programs|services|diary)\/[a-z0-9-]{1,60}\/$/.test(body.page) && knowledge.includes(body.page)) page = body.page;
+  } catch { messages = null; }
   if (!messages) return json({ error: 'request' }, 400);
 
   const client = new Anthropic({ timeout: 25000, maxRetries: 1 });
@@ -55,7 +60,8 @@ export async function POST(request) {
     output_config: { effort: 'low' },
     betas: ['server-side-fallback-2026-07-01'],
     fallbacks: 'default',
-    system: [{ type: 'text', text: persona.rules + '\n\n<website>\n' + knowledge + '\n</website>', cache_control: { type: 'ephemeral' } }],
+    system: [{ type: 'text', text: persona.rules + '\n\n<website>\n' + knowledge + '\n</website>', cache_control: { type: 'ephemeral' } },
+      ...(page ? [{ type: 'text', text: 'The visitor is reading the page ' + page + ' now. "This program", "this service" or "this" usually means that page.' }] : [])],
     messages
   });
   const timer = setTimeout(() => stream.abort(), MAX_MS); // the SDK timeout does not cover a stream that stalls midway

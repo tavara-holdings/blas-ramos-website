@@ -53,7 +53,7 @@
     (kids || []).forEach(function (c) { e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
     return e;
   }
-  var av = function () { return el('img', { className: 'amos-av', src: '/images/amos.jpg', alt: '', width: 48, height: 48 }); };
+  var av = function () { return el('img', { className: 'amos-av', src: '/images/amos.jpg?v=2', alt: '', width: 48, height: 48 }); };
   var log = el('div', { id: 'amos-log', role: 'log', 'aria-live': 'polite' });
   var inp = el('input', { id: 'amos-i', type: 'text', maxLength: 600, autocomplete: 'off', placeholder: 'Ask about programs or booking', 'aria-label': 'Ask AMOS a question' });
   var opener = el('button', { id: 'amos-open', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'amos-box', 'aria-label': 'Ask AMOS, AI Chief of Staff' }, [av(), el('span', {}, [el('b', {}, ['Ask AMOS']), el('small', {}, ['AI Chief of Staff'])])]);
@@ -98,7 +98,7 @@
     turns.push({ role: 'user', content: q });
     if (!live) { var a = prepared(q); if (a) turns.push({ role: 'assistant', content: a }); return; }
     busy = true; var got = '', m = el('div', { className: 'amos-m amos-w' }, ['One moment...']); log.appendChild(m); log.scrollTop = log.scrollHeight;
-    fetch('/api/amos/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: turns.slice(-11) }) }).then(function (r) {
+    fetch('/api/amos/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: turns.slice(-11), page: location.pathname }) }).then(function (r) {
       if (!r.ok || !r.body) throw new Error(r.status);
       var rd = r.body.getReader(), d = new TextDecoder();
       return (function next() { return rd.read().then(function (x) {
