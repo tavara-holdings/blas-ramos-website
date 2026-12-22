@@ -1,0 +1,22 @@
+{
+  "order": 2,
+  "slug": "lost-and-found",
+  "entry": "Entry 002",
+  "theme": "The Falls",
+  "date": null,
+  "title": "Lost and Found",
+  "opener": "I had a title, a salary, and absolutely no idea who I was.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/image_25.jpg",
+    "width": 1280,
+    "height": 727,
+    "alt": "Lost Found Searching signpost"
+  },
+  "related": "programs/shifting-gears",
+  "updated": "2026-12-22"
+}

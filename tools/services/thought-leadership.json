@@ -1,0 +1,71 @@
+{
+  "order": 6,
+  "slug": "thought-leadership",
+  "name": "Thought Leadership",
+  "tagline": "For leaders and organizations",
+  "topic": "Strategic writing and content",
+  "kicker": "Services",
+  "book_value": "Thought Leadership",
+  "title": "Thought Leadership: Strategic Writing · BLAS RAMOS",
+  "description": "Strategic writing and content by BLAS RAMOS, a published researcher (WIT Press), that positions leaders and organizations as authorities in their space.",
+  "service_type": "Thought leadership writing",
+  "audience": "Leaders and organizations",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Thought Leadership with BLAS RAMOS is strategic writing and content that positions leaders and organizations as authorities in their space. He is a published researcher (WIT Press).",
+  "facts": [
+    [
+      "For",
+      "Leaders and organizations"
+    ],
+    [
+      "Topics",
+      "Strategic writing and content"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What has he published?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "He is co-author of “Scenario-Driven Technology Foresight for BIM-Assisted Green Construction Technology,” WIT Press (UK), 2020."
+        }
+      ]
+    },
+    {
+      "heading": "Where can I read his writing?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In [The Diary](/diary/), written as it happens. Start with [Your Career KIT](/diary/career-kit/) or [3 Lessons in Leadership](/diary/3-lessons-leadership/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who is this service for?",
+      "a": "Leaders and organizations who want to be seen as authorities in their space."
+    },
+    {
+      "q": "How do I book Thought Leadership, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Start with your topic",
+    "text": "Tell BLAS RAMOS what you want to be known for.",
+    "button": "Ask about writing"
+  },
+  "updated": "2026-12-22"
+}

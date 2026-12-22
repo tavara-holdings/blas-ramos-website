@@ -1,0 +1,22 @@
+{
+  "order": 6,
+  "slug": "75-to-95-sla",
+  "entry": "Entry 006",
+  "theme": "Execution",
+  "date": null,
+  "title": "From 75% to 95% SLA: How I Rebuilt a Broken Service Delivery Machine",
+  "opener": "The number was 75. My job was 95. Nobody told me it was impossible.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80",
+    "width": 1200,
+    "height": 800,
+    "alt": "Team collaboration"
+  },
+  "related": "services/management-consulting",
+  "updated": "2026-12-22"
+}

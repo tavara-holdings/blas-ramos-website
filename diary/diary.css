@@ -1,0 +1,60 @@
+/* Diary pages: loaded after /programs/programs.css */
+:root{--text-mid:#5C6070}
+.story{background:#fff}
+.story-hero-image{width:100%;max-height:400px;overflow:hidden;background:#0B1730}
+.story-hero-image img{width:100%;height:400px;object-fit:cover;object-position:center}
+.story-hero-image svg{width:100%;height:auto;display:block}
+.story-lost-and-found .story-hero-image{max-height:none}
+.story-lost-and-found .story-hero-image img{height:auto}
+.story-the-driver .story-hero-image img{height:400px!important;object-position:center 30%!important}
+.dent-hero{aspect-ratio:4/5;height:auto!important;object-position:50% 70%!important}
+.story-article-header{max-width:780px;margin:0 auto;padding:2rem 1.25rem 0}
+.story-article-cat{display:inline-block;background:var(--red);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.35rem 1rem;border-radius:2px;margin-bottom:1.25rem}
+h1.story-article-title{font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1.2}
+.standfirst{font-size:1.05rem;color:var(--mid);margin-bottom:1rem}
+.story-article-meta{font-size:.9rem;color:#5B6478;padding-bottom:1.75rem;border-bottom:1px solid #E5E7EB}
+.story-article-body{max-width:780px;margin:0 auto;padding:2rem 1.25rem 2rem}
+.story-article-body p{font-size:1.1rem;line-height:1.85;color:#374151;margin-bottom:1.5rem}
+.story-article-body h2{font-size:1.3rem;font-weight:700;margin:2.5rem 0 .75rem}
+.story-article-body strong{color:var(--navy);font-weight:700}
+.story-article-body img{border-radius:8px}
+.story-signoff{max-width:780px;margin:0 auto;padding:0 1.25rem 3.5rem;font-size:.95rem;color:var(--mid)}
+.story-signoff strong{color:var(--navy)}
+.nanay-float-layout{overflow:hidden;margin-bottom:2rem}
+.nanay-wrap-portrait{max-width:360px;margin:0 auto 1.5rem}
+.nanay-wrap-portrait img{width:100%;height:auto;box-shadow:0 12px 36px rgba(11,23,48,.22)}
+.nanay-poem{clear:both;margin-top:2.5rem;padding:2rem;background:linear-gradient(135deg,#0B1730,#1a2a4a);border-radius:6px}
+.nanay-poem p{color:rgba(255,255,255,.9)}
+.nanay-poem p.nanay-poem-title{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:#fff}
+.nanay-poem-lines{display:flex;flex-direction:column;gap:.85rem;margin-bottom:1.75rem}
+.nanay-poem-lines p{font-size:1rem;line-height:1.6;margin:0}
+.story-article-body .nanay-letter{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:#FF6B7A;margin-right:.25rem}
+.nanay-poem p.nanay-poem-close{font-family:'Playfair Display',serif;font-style:italic;margin:0;border-top:1px solid rgba(255,255,255,.25);padding-top:1.25rem}
+.lessons-grid{display:grid;gap:2rem;margin:2.5rem 0 2rem}
+.lesson-card{background:var(--navy);border-radius:12px;overflow:hidden}
+.lesson-card .lesson-card-img{width:100%;height:180px;object-fit:cover;border-radius:0}
+.lesson-card-body{padding:1.5rem}
+.story-article-body .lesson-number{font-size:.75rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#FF6B7A;margin-bottom:.5rem}
+.story-article-body .lesson-title{font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:.9rem;line-height:1.35}
+.story-article-body .lesson-body{font-size:.95rem;color:rgba(220,230,255,.88);line-height:1.8;margin:0}
+.story-article-body .lesson-body em{color:rgba(220,230,255,.95)}
+.story-article-body .lesson-body strong{color:#fff}
+.btb-event-photo img{width:100%;height:auto}
+.signup{background:var(--sand)!important}
+.signup form{display:flex;flex-wrap:wrap;gap:.75rem;max-width:560px}
+.signup input[type=email]{flex:1 1 240px;min-width:0;font:inherit;padding:.8rem 1rem;border:1px solid #7C8494;border-radius:4px;background:#fff;color:var(--navy)}
+.signup input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.signup button{font:700 .8rem 'DM Sans',sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;border:0;border-radius:4px;padding:1rem 1.6rem;cursor:pointer}
+.signup button:hover{background:#A50D26}
+#diaryMsg{min-height:1.7em;margin-top:.75rem;color:#166534;font-weight:600}
+#diaryMsg.error{color:#B00020}
+.signup .small{margin-top:0;font-size:.9rem;color:var(--mid)}
+.other-list span{display:block}
+@media(min-width:700px){
+.story-article-header,.story-article-body,.story-signoff{padding-left:2rem;padding-right:2rem}
+.story-article-header{padding-top:2.5rem}
+.nanay-wrap-portrait{float:left;width:340px;margin:0 2rem 1.25rem 0}
+.lessons-grid{grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.diary-list{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:760px){.dent-hero{aspect-ratio:auto;height:560px!important;object-position:50% 74%!important}.story-which-dent-is-yours .story-hero-image{max-height:none}}

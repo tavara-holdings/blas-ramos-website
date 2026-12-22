@@ -1,0 +1,22 @@
+{
+  "order": 1,
+  "slug": "from-pavement-to-platform",
+  "entry": "Entry 001",
+  "theme": "The Rises",
+  "date": null,
+  "title": "From Pavement to Platform - A Taxi Driver Leads",
+  "opener": "The taxi driver didn't know he was being watched. Neither did I.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/image_24.jpg",
+    "width": 900,
+    "height": 375,
+    "alt": "Taxi on a rainy city night"
+  },
+  "related": "programs/shifting-gears",
+  "updated": "2026-12-22"
+}

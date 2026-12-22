@@ -1,0 +1,76 @@
+{
+  "order": 3,
+  "slug": "leadership-mentorship",
+  "name": "Leadership Mentorship",
+  "tagline": "From lived experience",
+  "topic": "One-on-one mentorship for leaders",
+  "kicker": "Services",
+  "book_value": "Leadership Mentorship",
+  "title": "Leadership Mentorship, One-on-One · BLAS RAMOS",
+  "description": "One-on-one leadership mentorship with BLAS RAMOS, drawing from lived experience across 12 industries and 8 personal cycles of reinvention.",
+  "service_type": "Leadership mentorship",
+  "audience": "Leaders",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Leadership Mentorship is one-on-one mentorship with BLAS RAMOS, drawing from lived experience across 12 industries and 8 personal cycles of reinvention.",
+  "facts": [
+    [
+      "For",
+      "Leaders"
+    ],
+    [
+      "Format",
+      "One-on-one"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What does the mentorship draw from?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "His first job was driving a taxi. He went on to lead across 12 industries, and eight times he had to start over. Today he is the Founder & Chief Visionary Officer of TAVARA HOLDINGS."
+        },
+        {
+          "type": "quote",
+          "text": "Your failures are not your story. What you do after them is.",
+          "by": "BLAS RAMOS"
+        }
+      ]
+    },
+    {
+      "heading": "Where can I read his story?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In [The Diary](/diary/). Start with [From Pavement to Platform](/diary/from-pavement-to-platform/) or [The Driver, The Manager, The Director, The Founder](/diary/the-driver/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the mentorship one-on-one?",
+      "a": "Yes. It is one-on-one with BLAS RAMOS."
+    },
+    {
+      "q": "How do I book Leadership Mentorship, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Ask about mentorship",
+    "text": "Tell BLAS RAMOS where you are now and where you want to go.",
+    "button": "Ask about mentorship"
+  },
+  "updated": "2026-12-22"
+}
