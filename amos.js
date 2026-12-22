@@ -96,7 +96,8 @@
   }
   function ask(q) {
     turns.push({ role: 'user', content: q });
-    if (!live) { var a = prepared(q); if (a) turns.push({ role: 'assistant', content: a }); return; }
+    // someone in danger always gets the same careful answer at once
+    if (!live || find(q) === 'crisis') { var a = prepared(q); if (a) turns.push({ role: 'assistant', content: a }); return; }
     busy = true; var got = '', m = el('div', { className: 'amos-m amos-w' }, ['One moment...']); log.appendChild(m); log.scrollTop = log.scrollHeight;
     fetch('/api/amos/', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: turns.slice(-11), page: location.pathname }) }).then(function (r) {
       if (!r.ok || !r.body) throw new Error(r.status);

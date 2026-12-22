@@ -29,3 +29,5 @@ form button[type=submit]{background:var(--ink)!important}form button[type=submit
 .hero h1 .h1-topic{letter-spacing:0!important;line-height:1.4!important;margin-top:1rem}
 form button[type=submit]{font:600 .98rem/1.2 'DM Sans',sans-serif!important;letter-spacing:0!important;text-transform:none!important;border-radius:2px!important}
 @media(min-width:700px){.other-list>:last-child:nth-child(odd){grid-column:1/-1}}
+.nav-book-m{display:none}@media(max-width:1250px){.nav-book-m{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;margin-right:.6rem;padding:0 1.05rem;border-radius:4px;background:#C8102E;color:#fff!important;font:600 .95rem "DM Sans",sans-serif;text-decoration:none}}
+@media(max-width:480px){.nav-logo-tagline{display:none}.nav-logo-name{white-space:nowrap}.nav-logo img{height:48px!important;width:auto!important}}
