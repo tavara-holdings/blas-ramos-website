@@ -53,7 +53,7 @@
     (kids || []).forEach(function (c) { e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
     return e;
   }
-  var av = function () { return el('img', { className: 'amos-av', src: '/images/amos.jpg', alt: '', width: 48, height: 48 }); };
+  var av = function () { return el('img', { className: 'amos-av', src: '/images/amos.jpg?v=2', alt: '', width: 48, height: 48 }); };
   var log = el('div', { id: 'amos-log', role: 'log', 'aria-live': 'polite' });
   var inp = el('input', { id: 'amos-i', type: 'text', maxLength: 600, autocomplete: 'off', placeholder: 'Ask about programs or booking', 'aria-label': 'Ask AMOS a question' });
   var opener = el('button', { id: 'amos-open', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'amos-box', 'aria-label': 'Ask AMOS, AI Chief of Staff' }, [av(), el('span', {}, [el('b', {}, ['Ask AMOS']), el('small', {}, ['AI Chief of Staff'])])]);
