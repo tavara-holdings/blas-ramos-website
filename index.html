@@ -2828,7 +2828,7 @@ function handleContactForm(e) {
     return;
   }
 
-  // Sends through Web3Forms (same service and key as tavaraholdings.com); mail app only if sending fails
+
   var subject = encodeURIComponent('Inquiry from blasramos.com - ' + name);
   function val(n){ var el=form.querySelector('[name="'+n+'"]'); return el ? sanitize(el.value || '') : ''; }
   var body = encodeURIComponent(message + '\n\nFrom: ' + name + '\nEmail: ' + email + '\nOrganization: ' + val('contact_org') + '\nService: ' + val('contact_service') + '\nEvent date: ' + val('event_date') + '\nAudience size: ' + val('audience_size') + '\nEvent place: ' + val('event_place') + '\nDelivery: ' + val('event_format') + '\nSession length: ' + val('event_length'));
