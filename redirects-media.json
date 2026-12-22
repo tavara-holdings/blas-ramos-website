@@ -1,0 +1,22 @@
+[
+  {
+    "source": "/images/image_19.jpg",
+    "destination": "/images/speaker/blas-ramos-speaker-outdoor-portrait.jpg",
+    "permanent": true
+  },
+  {
+    "source": "/images/image_20.jpg",
+    "destination": "/images/speaker/blas-ramos-summit-banner.jpg",
+    "permanent": true
+  },
+  {
+    "source": "/images/image_21.jpg",
+    "destination": "/images/speaker/blas-ramos-speaking-with-microphone.jpg",
+    "permanent": true
+  },
+  {
+    "source": "/images/image_23.webp",
+    "destination": "/images/speaker/blas-ramos-speaking-training-session.webp",
+    "permanent": true
+  }
+]
