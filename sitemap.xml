@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://blasramos.com/</loc><lastmod>2026-12-22</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://blasramos.com/</loc><lastmod>2026-12-22</lastmod>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-leadership-speaker.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-headshot.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-hero-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-speaker-outdoor-portrait.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-summit-banner.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-speaking-with-microphone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://blasramos.com/images/speaker/blas-ramos-speaking-training-session.webp</image:loc></image:image>
+  </url>
   <url><loc>https://blasramos.com/downloads/BLAS-RAMOS-Speaker-Profile.pdf</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://blasramos.com/programs/the-dents-of-leading/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://blasramos.com/programs/breaking-the-barriers/</loc><lastmod>2026-12-22</lastmod></url>
