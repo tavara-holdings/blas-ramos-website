@@ -1,0 +1,22 @@
+{
+  "order": 8,
+  "slug": "breaking-the-barriers",
+  "entry": "Entry 008",
+  "theme": "The Rises",
+  "date": null,
+  "title": "Breaking the Barriers",
+  "opener": "The barrier was not knowledge. It was the permission to act on it.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/image_27.jpg",
+    "width": 1400,
+    "height": 381,
+    "alt": "Breaking the Barriers - Group photo with participants"
+  },
+  "related": "programs/breaking-the-barriers",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,23 @@
+{
+  "order": 12,
+  "slug": "which-dent-is-yours",
+  "entry": "Entry 012",
+  "theme": "The Falls",
+  "date": null,
+  "title": "Which Dent Is Yours?",
+  "opener": "I had great ideas. I just never said them in the room.",
+  "standfirst": [
+    "I had great ideas. I just never said them in the room."
+  ],
+  "signoff": [
+    "Founder, TAVARA HOLDINGS · OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/entry-012-taxi.jpg",
+    "width": 1333,
+    "height": 2000,
+    "alt": "Front of an old orange taxi with a dent in its bumper"
+  },
+  "related": "programs/the-dents-of-leading",
+  "updated": "2026-12-22"
+}

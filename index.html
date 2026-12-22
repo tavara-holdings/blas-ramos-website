@@ -2399,232 +2399,6 @@
     }
   }
 
-/* Story overlay/modal styles */
-.story-overlay {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  width: 100%;
-  height: 100%;
-  background: #FFFFFF;
-  z-index: 10000;
-  overflow-x: hidden;
-  overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
-}
-.story-overlay.active { display: block !important; }
-@keyframes fadeInStory {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.story-overlay-nav {
-  background: #0B1730;
-  padding: 1rem 2rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: sticky;
-  top: 0;
-  z-index: 10001;
-}
-.story-overlay-nav a,
-.story-overlay-nav button {
-  color: #FFFFFF;
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 500;
-  background: none;
-  border: none;
-  cursor: pointer;
-  font-family: 'DM Sans', sans-serif;
-  letter-spacing: 0.5px;
-  transition: color 0.3s;
-}
-.story-overlay-nav a:hover,
-.story-overlay-nav button:hover { color: #E52235; }
-.story-overlay-nav .nav-brand {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #FFFFFF;
-}
-.story-overlay .story-hero-image {
-  width: 100%;
-  max-height: 400px;
-  overflow: hidden;
-  background: #0d0d0d;
-}
-.story-overlay .story-hero-image img {
-  width: 100%;
-  height: 400px;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-}
-.story-overlay .story-hero-image svg {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-.story-overlay .story-article-header {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 3rem 2rem 0;
-}
-.story-overlay .story-article-cat {
-  display: inline-block;
-  background: #E52235;
-  color: #FFFFFF;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  padding: 0.35rem 1rem;
-  border-radius: 2px;
-  margin-bottom: 1.25rem;
-}
-.story-overlay .story-article-title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(2rem, 5vw, 2.8rem);
-  font-weight: 900;
-  color: #0B1730;
-  line-height: 1.2;
-  margin-bottom: 1rem;
-}
-.story-overlay .story-article-meta {
-  font-size: 0.85rem;
-  color: #6B7280;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid #E5E7EB;
-}
-.story-overlay .story-article-body {
-  max-width: 780px;
-  margin: 0 auto;
-  padding: 2rem 2rem 4rem;
-}
-.story-overlay .story-article-body p,
-.story-overlay .story-article-body .story-p {
-  font-size: 1.1rem;
-  line-height: 1.85;
-  color: #374151;
-  margin-bottom: 1.5rem;
-}
-.story-overlay .story-article-body h4 {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: #0B1730 !important;
-  margin: 2.5rem 0 0.75rem;
-}
-.story-overlay .story-article-body strong {
-  color: #0B1730;
-  font-weight: 700;
-}
-.story-overlay .story-article-body img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-}
-/* Nanay poem inside overlay - override body p color */
-.story-overlay .story-article-body .nanay-poem {
-  color: #fff;
-}
-.story-overlay .story-article-body .nanay-poem p,
-.story-overlay .story-article-body .nanay-poem-lines p {
-  color: rgba(255,255,255,0.88) !important;
-}
-.story-overlay .story-article-body .nanay-poem-title {
-  color: #fff !important;
-}
-.story-overlay .story-article-body .nanay-poem-close {
-  color: rgba(255,255,255,0.9) !important;
-}
-.story-overlay .story-article-body .nanay-letter {
-  color: #E52235 !important;
-}
-/* Lesson card overrides inside story overlay */
-.story-overlay .story-article-body .lesson-card-body {
-  background: rgba(11,23,48,0.85) !important;
-}
-.story-overlay .story-article-body .lesson-number {
-  color: #e52235 !important;
-}
-.story-overlay .story-article-body .lesson-title {
-  color: #ffffff !important;
-}
-.story-overlay .story-article-body .lesson-body {
-  color: rgba(220,230,255,0.82) !important;
-}
-.story-overlay .story-article-body .lesson-body em {
-  color: rgba(220,230,255,0.92) !important;
-}
-.story-overlay .story-article-body .lesson-body strong {
-  color: #ffffff !important;
-}
-.story-overlay .story-article-footer {
-  background: #0B1730;
-  padding: 3rem 2rem;
-  text-align: center;
-}
-.story-overlay .story-article-footer p {
-  color: #8A8E9C;
-  font-size: 0.85rem;
-  margin: 0.25rem 0;
-}
-.story-overlay .story-article-footer a {
-  color: #E52235;
-  text-decoration: none;
-}
-
-/* Nanay float layout inside overlay */
-.story-overlay .nanay-float-layout {
-  overflow: hidden;
-  margin: 0 0 2rem;
-}
-.story-overlay .nanay-wrap-portrait {
-  float: right;
-  width: 280px;
-  margin: 0 0 1.5rem 2rem;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
-}
-.story-overlay .nanay-wrap-portrait img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-.story-overlay .btb-event-photo {
-  margin-bottom: 2.5rem;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 12px 40px rgba(11,23,48,0.15);
-}
-
-#story-lost-and-found .story-hero-image {
-  max-height: none;
-}
-#story-lost-and-found .story-hero-image img {
-  height: auto;
-}
-.story-overlay .btb-event-photo img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-@media (max-width: 600px) {
-  .story-overlay .nanay-wrap-portrait {
-    float: none;
-    width: 100%;
-    margin: 1.5rem 0;
-  }
-}
-
-
-
 </style>
   
 <style>/* one content width site-wide */.stories-inner,.stories-grid,.stories-full{max-width:1200px!important}#dents>*{max-width:1200px;margin-left:auto;margin-right:auto}</style>
@@ -2709,13 +2483,8 @@ body>footer .footer-divider{background:#E5DED3!important}
 body>footer>p{font-size:.75rem!important}
 .plat-card .plat-logo img[alt="KONEKBID"]{transform:none}.plat-logo:has(img[alt="KONEKBID"]){background:#0B1730;border:1px solid rgba(255,255,255,.2)}
 /* articles */
-.story-article-footer .art-book{display:inline-block;background:#C8102E;color:#fff!important;text-decoration:none;font:700 .85rem 'DM Sans',sans-serif;padding:.75rem 1.4rem;border-radius:4px;margin:0 1rem .75rem 0}
-.story-overlay .story-article-meta.sub{text-transform:none;letter-spacing:0;font-size:1.05rem;line-height:1.7;margin:1rem 0 0;padding-left:0;padding-right:0}
-.story-overlay .story-overlay-inner,.story-overlay .story-overlay-inner .story-full{padding:0!important;margin:0!important;max-width:none!important;border:0!important}
-#story-the-driver .story-hero-image{height:400px!important;max-height:none!important;overflow:hidden}#story-the-driver .story-hero-image img{height:400px!important;max-height:none!important;object-fit:cover!important;object-position:center 30%!important}
 .nav-links a{white-space:nowrap}
 @media(min-width:1251px) and (max-width:1500px){nav{padding-left:2.5rem!important;padding-right:2.5rem!important}.nav-links{gap:1.35rem!important}.nav-links a{letter-spacing:.05em!important}.nav-logo-tagline{white-space:nowrap}.hero-video-panel.stage{width:min(34vw,560px);right:4%}}
-.story-overlay .lessons-grid{grid-template-columns:1fr}
 @media(max-width:1250px){.nav-links{display:none!important}.hamburger{display:flex!important}.mobile-menu{display:flex}}
 .mobile-menu{justify-content:flex-start;gap:1.05rem;padding:7rem 1.5rem 2rem;overflow-y:auto}.mobile-menu a{font-size:1.5rem}
 @media(max-width:1100px){
@@ -2748,52 +2517,17 @@ body>footer .footer-sig-quote{white-space:normal!important;overflow:visible!impo
 @media(max-width:768px){.hero-line{font-size:.95rem}.hero-name{font-size:clamp(.75rem,3.2vw,1.02rem);margin-bottom:.4rem}}
 </style>
 <style>.dent-hero{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}@media(min-width:760px){.dent-hero{aspect-ratio:auto;height:560px;object-position:50% 74%}}/* diary 3-3-3-3 */@media(min-width:900px){.stories-grid:not(.filtered)>.story-card:nth-child(n+2):not(.featured){grid-column:span 2!important}}</style>
+<style>/* whole card opens its page */.story-card,.topic-card{position:relative}.card-link{color:inherit;text-decoration:none}.card-link::after{content:"";position:absolute;inset:0;z-index:2}.card-link:focus-visible{outline:none}.story-card:has(.card-link:focus-visible),.topic-card:has(.card-link:focus-visible){outline:3px solid #C8102E;outline-offset:3px}</style>
 </head>
 <body >
 
 <!-- Core onclick functions - defined immediately so they work before full page load -->
 <script>
-var _storyScrollPos = 0;
-
-var _storyOpener = null;
-function openStory(slug, fromHistory) {
-  var overlay = document.getElementById('story-' + slug);
-  if (!overlay) return;
-  hideStories();
-  _storyOpener = document.activeElement;
-  _storyScrollPos = window.pageYOffset || document.documentElement.scrollTop;
-  overlay.style.display = 'block';
-  overlay.classList.add('active');
-  overlay.scrollTop = 0;
-  document.body.style.overflow = 'hidden';
-  document.documentElement.style.overflow = 'hidden';
-  if (!fromHistory) history.pushState({story: slug}, '', '#diary-' + slug);
-  var b = overlay.querySelector('.story-overlay-nav button'); if (b) b.focus({preventScroll: true});
-}
-
-function hideStories() {
-  var actives = document.querySelectorAll('.story-overlay.active');
-  for (var i = 0; i < actives.length; i++) {
-    actives[i].classList.remove('active');
-    actives[i].style.display = '';
-  }
-  return actives.length;
-}
-
-function closeStory(fromHistory) {
-  if (!hideStories()) return;
-  document.body.style.overflow = '';
-  document.documentElement.style.overflow = '';
-  window.scrollTo({top: _storyScrollPos, behavior: 'instant'});
-  if (fromHistory !== true) history.replaceState(null, '', location.pathname + location.search);
-  if (_storyOpener && _storyOpener.focus) _storyOpener.focus({preventScroll: true});
-}
-
-function storyFromHash() {
-  var m = location.hash.match(/^#diary-(.+)$/);
-  if (m) openStory(m[1], true); else closeStory(true);
-}
-window.addEventListener('popstate', storyFromHash);
+// Old Diary links (#diary-<story>) go to the story's own page
+(function () {
+  var m = location.hash.match(/^#diary-([a-z0-9-]+)$/);
+  if (m && m[1] !== 'form' && m[1] !== 'msg') location.replace('/diary/' + m[1] + '/');
+})();
 
 function closeMobile() {
   var mm = document.getElementById('mobileMenu');
@@ -3232,34 +2966,34 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
     </div>
   </div>
   <div class="topics-grid">
-    <div class="topic-card reveal reveal-delay-1" onclick="pick('Transformation Workshops');goConnect()">
+    <div class="topic-card reveal reveal-delay-1">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><path d="M12 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/><path d="M8 14v7h8v-7"/><path d="M5 10h14l-2 4H7l-2-4z"/><path d="M12 8v2"/></svg></span>
-      <div class="topic-name">Transformation Workshops</div>
+      <div class="topic-name"><a class="card-link" href="/services/transformation-workshops/">Transformation Workshops</a></div>
       <div class="topic-desc">Half-day to 2-day workshops on The Dents of Leading, built around your team&rsquo;s real situations.</div>
     </div>
-    <div class="topic-card reveal reveal-delay-2" onclick="pick('Executive Coaching');goConnect()">
+    <div class="topic-card reveal reveal-delay-2">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a4 4 0 0 1 4-4h4"/><path d="M16 11l3 3 3-3"/><path d="M19 14V7"/></svg></span>
-      <div class="topic-name">Executive Coaching</div>
+      <div class="topic-name"><a class="card-link" href="/services/executive-coaching/">Executive Coaching</a></div>
       <div class="topic-desc">ICF coaching program graduate. Coaching partnerships for senior leaders navigating transitions, growth, and complex decisions. Grounded in NLP and 20+ years of executive experience.</div>
     </div>
-    <div class="topic-card reveal reveal-delay-3" onclick="pick('Leadership Mentorship');goConnect()">
+    <div class="topic-card reveal reveal-delay-3">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><path d="M4 20v-2a4 4 0 0 1 4-4h1"/><circle cx="17" cy="11" r="3"/><path d="M13 22v-2a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v2"/><path d="M12 10l2-2"/></svg></span>
-      <div class="topic-name">Leadership Mentorship</div>
+      <div class="topic-name"><a class="card-link" href="/services/leadership-mentorship/">Leadership Mentorship</a></div>
       <div class="topic-desc">One-on-one mentorship drawing from lived experience across 12 industries and 8 personal cycles of reinvention. </div>
     </div>
-    <div class="topic-card reveal reveal-delay-4" onclick="pick('Management Consulting');goConnect()">
+    <div class="topic-card reveal reveal-delay-4">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16l4-5 4 3 4-6"/><circle cx="7" cy="16" r="1.5" fill="#E52235" stroke="none"/><circle cx="11" cy="11" r="1.5" fill="#E52235" stroke="none"/><circle cx="15" cy="14" r="1.5" fill="#E52235" stroke="none"/><circle cx="19" cy="8" r="1.5" fill="#E52235" stroke="none"/></svg></span>
-      <div class="topic-name">Management Consulting</div>
+      <div class="topic-name"><a class="card-link" href="/services/management-consulting/">Management Consulting</a></div>
       <div class="topic-desc">Strategy, operations, and organizational transformation. CMC program graduate. From 75% to 95% SLA.</div>
     </div>
-    <div class="topic-card reveal" style="transition-delay:0.5s;" onclick="pick('Team Training Programs');goConnect()">
+    <div class="topic-card reveal" style="transition-delay:0.5s;">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="8" r="2.5"/><circle cx="12" cy="6" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M2 20v-1a4 4 0 0 1 4-4h0"/><path d="M8 20v-1a4 4 0 0 1 4-4h0a4 4 0 0 1 4 4v1"/><path d="M22 20v-1a4 4 0 0 1-4-4h0"/></svg></span>
-      <div class="topic-name">Team Training Programs</div>
+      <div class="topic-name"><a class="card-link" href="/services/team-training-programs/">Team Training Programs</a></div>
       <div class="topic-desc">Competency frameworks, capability building, and succession planning, developed for 50+ consultants across APAC, NA, and EMEA.</div>
     </div>
-    <div class="topic-card reveal" style="transition-delay:0.6s;" onclick="pick('Thought Leadership');goConnect()">
+    <div class="topic-card reveal" style="transition-delay:0.6s;">
       <span class="topic-icon"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 2.6-1.4 4.9-3.5 6.2V17a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1v-1.8A7 7 0 0 1 12 2z"/><path d="M9 21h6"/><path d="M10 17v-3l-1.5-1.5"/><path d="M14 17v-3l1.5-1.5"/></svg></span>
-      <div class="topic-name">Thought Leadership</div>
+      <div class="topic-name"><a class="card-link" href="/services/thought-leadership/">Thought Leadership</a></div>
       <div class="topic-desc">Published researcher (WIT Press). Strategic writing and content that positions leaders and organizations as authorities in their space.</div>
     </div>
   </div>
@@ -3441,7 +3175,7 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
       <div class="section-tag">Written as it happens</div>
       <h2 class="section-title">The Diary.</h2>
     </div>
-    <a href="javascript:void(0)" class="view-all reveal" style="pointer-events:none;opacity:0;visibility:hidden;">
+    <a href="/diary/" class="view-all reveal">
       Read All Entries
       <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
@@ -3458,171 +3192,171 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
     <div class="stories-grid">
 
     <!-- Entry 000 (pinned) -->
-    <div class="story-card featured" data-category="leadership" onclick="openStory('why-i-started')" style="cursor:pointer;">
+    <div class="story-card featured" data-category="leadership">
       <div class="story-card-inner">
         <img src="images/entry-000-blas-ramos-desk.jpg" width="1024" height="768" alt="BLAS RAMOS's desk: laptop, monitor and microphone" loading="lazy" style="width:100%;height:260px;object-fit:cover;object-position:center;display:block;border-radius:12px;margin-bottom:1.5rem;">
         <div class="diary-meta">
           <span class="diary-number">Entry 000</span>
           <span class="story-card-tag">The Builds</span>
         </div>
-        <h3 class="story-card-title">Why I Started This. All of It.</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/why-i-started/">Why I Started This. All of It.</a></h3>
         <p class="diary-opener">"Eight times I had to start over. Rebuilding at mid-life. Still building. This is where it started."</p>
         <span class="story-card-arrow">&rarr; Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 001 -->
-    <div style="cursor:pointer" onclick="openStory('from-pavement-to-platform')" class="story-card" data-category="advocacy">
+    <div class="story-card" data-category="advocacy">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 001</span>
                     <span class="story-card-tag">The Rises</span>
         </div>
-        <h3 class="story-card-title">From Pavement to Platform - A Taxi Driver Leads</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/from-pavement-to-platform/">From Pavement to Platform - A Taxi Driver Leads</a></h3>
         <p class="diary-opener">"The taxi driver didn't know he was being watched. Neither did I."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 002 -->
-    <div style="" onclick="openStory('lost-and-found')" class="story-card" data-category="personal">
+    <div class="story-card" data-category="personal">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 002</span>
                     <span class="story-card-tag">The Falls</span>
         </div>
-        <h3 class="story-card-title">Lost and Found</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/lost-and-found/">Lost and Found</a></h3>
         <p class="diary-opener">"I had a title, a salary, and absolutely no idea who I was."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 003 -->
-    <div style="cursor:pointer" onclick="openStory('letter-to-nanay')" class="story-card" data-category="advocacy">
+    <div class="story-card" data-category="advocacy">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 003</span>
                     <span class="story-card-tag">The Rises</span>
         </div>
-        <h3 class="story-card-title">A Letter to Nanay: The Light That Guided Us Home</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/letter-to-nanay/">A Letter to Nanay: The Light That Guided Us Home</a></h3>
         <p class="diary-opener">"Nanay, you never saw the corner office. But you built everything in it."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 004 -->
-    <div style="cursor:pointer" onclick="openStory('career-kit')" class="story-card" data-category="leadership">
+    <div class="story-card" data-category="leadership">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 004</span>
                     <span class="story-card-tag">The Builds</span>
         </div>
-        <h3 class="story-card-title">Your Career KIT: Knowledge, Influence, and Trust</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/career-kit/">Your Career KIT: Knowledge, Influence, and Trust</a></h3>
         <p class="diary-opener">"They asked me what made me valuable. I didn't have an answer. Not yet."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 005 -->
-    <div style="cursor:pointer" onclick="openStory('creating-immediate-impact')" class="story-card" data-category="leadership">
+    <div class="story-card" data-category="leadership">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 005</span>
                     <span class="story-card-tag">The Builds</span>
         </div>
-        <h3 class="story-card-title">What I Learned About Creating Immediate Impact</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/creating-immediate-impact/">What I Learned About Creating Immediate Impact</a></h3>
         <p class="diary-opener">"The fastest way to create impact in a new environment is not to arrive with answers."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 006 -->
-    <div style="cursor:pointer" onclick="openStory('75-to-95-sla')" class="story-card" data-category="execution">
+    <div class="story-card" data-category="execution">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 006</span>
                     <span class="story-card-tag">Execution</span>
         </div>
-        <h3 class="story-card-title">From 75% to 95% SLA: How I Rebuilt a Broken Service Delivery Machine</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/75-to-95-sla/">From 75% to 95% SLA: How I Rebuilt a Broken Service Delivery Machine</a></h3>
         <p class="diary-opener">"The number was 75. My job was 95. Nobody told me it was impossible."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 007 -->
-    <div style="cursor:pointer" onclick="openStory('3-lessons-leadership')" class="story-card" data-category="leadership">
+    <div class="story-card" data-category="leadership">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 007</span>
                     <span class="story-card-tag">The Builds</span>
         </div>
-        <h3 class="story-card-title">3 Lessons in Leadership</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/3-lessons-leadership/">3 Lessons in Leadership</a></h3>
         <p class="diary-opener">"Three things I wish someone had told me before I led my first team."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 008 -->
-    <div style="cursor:pointer" onclick="openStory('breaking-the-barriers')" class="story-card" data-category="advocacy">
+    <div class="story-card" data-category="advocacy">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 008</span>
                     <span class="story-card-tag">The Rises</span>
         </div>
-        <h3 class="story-card-title">Breaking the Barriers</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/breaking-the-barriers/">Breaking the Barriers</a></h3>
         <p class="diary-opener">"The barrier was not knowledge. It was the permission to act on it."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 009 -->
-    <div style="" onclick="openStory('origin-of-opxis')" class="story-card" data-category="advocacy">
+    <div class="story-card" data-category="advocacy">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 009</span>
                     <span class="story-card-tag">The Rises</span>
         </div>
-        <h3 class="story-card-title">I Was the Case Study Before I Became the Framework</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/origin-of-opxis/">I Was the Case Study Before I Became the Framework</a></h3>
         <p class="diary-opener">"The framework came after the fall. Not before."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 010 -->
-    <div style="" onclick="openStory('in-and-out')" class="story-card" data-category="personal">
+    <div class="story-card" data-category="personal">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 010</span>
           <span class="story-card-tag">The Falls</span>
         </div>
-        <h3 class="story-card-title">IN &amp; OUT</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/in-and-out/">IN &amp; OUT</a></h3>
         <p class="diary-opener">"I thought I'd stay until retirement. The reorg had other plans."</p>
         <span class="story-card-arrow">→ Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 011 -->
-    <div style="" onclick="openStory('the-driver')" class="story-card" data-category="personal">
+    <div class="story-card" data-category="personal">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 011</span>
           <span class="story-card-tag">The Falls</span>
         </div>
-        <h3 class="story-card-title">THE DRIVER &rarr; THE MANAGER &rarr; THE DIRECTOR &rarr; THE FOUNDER</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/the-driver/">THE DRIVER &rarr; THE MANAGER &rarr; THE DIRECTOR &rarr; THE FOUNDER</a></h3>
         <p class="diary-opener">"Managed out six times. Retrenched twice. Eight endings I never chose. For a long time, I kept score."</p>
         <span class="story-card-arrow">&rarr; Continue reading</span>
       </div>
     </div>
 
     <!-- Entry 012 - LATEST -->
-    <div style="cursor:pointer" onclick="openStory('which-dent-is-yours')" class="story-card" data-category="personal">
+    <div class="story-card" data-category="personal">
       <div class="story-card-inner">
         <div class="diary-meta">
           <span class="diary-number">Entry 012</span>
           <span class="story-card-tag" style="background:#E52235;color:#fff;padding:0.2rem 0.6rem;border-radius:4px;">Latest</span>
           <span class="story-card-tag">The Falls</span>
         </div>
-        <h3 class="story-card-title">Which Dent Is Yours?</h3>
+        <h3 class="story-card-title"><a class="card-link" href="/diary/which-dent-is-yours/">Which Dent Is Yours?</a></h3>
         <p class="diary-opener">"I had great ideas. I just never said them in the room."</p>
         <span class="story-card-arrow">&rarr; Continue reading and get the free self-check</span>
       </div>
@@ -3845,12 +3579,12 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
       </div>
       <div class="footer-col">
         <h4>Services</h4>
-        <a href="#topics">Executive Coaching</a>
-        <a href="#topics">Leadership Mentorship</a>
-        <a href="#topics">Transformation Workshops</a>
-        <a href="#topics">Management Consulting</a>
-        <a href="#topics">Team Training Programs</a>
-        <a href="#topics">Thought Leadership</a>
+        <a href="/services/executive-coaching/">Executive Coaching</a>
+        <a href="/services/leadership-mentorship/">Leadership Mentorship</a>
+        <a href="/services/transformation-workshops/">Transformation Workshops</a>
+        <a href="/services/management-consulting/">Management Consulting</a>
+        <a href="/services/team-training-programs/">Team Training Programs</a>
+        <a href="/services/thought-leadership/">Thought Leadership</a>
       </div>
       <div class="footer-col">
         <h4>Get in Touch</h4>
@@ -3879,510 +3613,23 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
   <p style="text-align:center;font-size:0.6rem;line-height:1.6;color:#5B6478;margin-top:0.75rem;padding:0 2rem;">All original content, frameworks, and TAVARA HOLDINGS brand names and logos on this site are the property of TAVARA HOLDINGS and its subsidiaries. Client and third-party names, logos and images belong to their respective owners. No part of this website may be reproduced, distributed, or transmitted in any form without prior written consent. Unauthorized use may result in legal action.</p>
 </footer>
 
-<div class="story-overlay" id="story-from-pavement-to-platform">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image"><img loading="lazy" src="images/image_24.jpg" width="900" height="375" alt="Taxi on a rainy city night" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;"></div>
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 001 &middot; The Rises</div>
-    <h2 class="story-article-title">From Pavement to Platform - A Taxi Driver Leads</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">I drove a taxi.</p>
-<p class="story-p">Not as a side hustle. Not as a "gap year experience." As my job. My only source of income after finishing college in the Philippines.</p>
-<p class="story-p">No corporate ladder. No management trainee program. No mentor waiting to hand me a roadmap. Just a steering wheel, a meter, and twelve-hour shifts through Manila traffic.</p>
-<p class="story-p">I'm telling you this because everything I know about transformation - everything I now teach to executives, teams, and organizations - started on that pavement.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">What the Taxi Taught Me</h4>
-<p class="story-p">When you drive a taxi, you learn things that no business school will ever teach you.</p>
-<p class="story-p">You learn to read people in seconds. Who's in a hurry. Who's had a bad day. Who wants to talk. Who needs silence. That skill? I still use it in every boardroom I walk into.</p>
-<p class="story-p">You learn that every fare is a negotiation. Not for money - for trust. A passenger is trusting you with their time, their safety, sometimes their secrets. You earn that trust in the first thirty seconds or you lose it.</p>
-<p class="story-p">You learn that the route matters less than the driver. Two drivers can take the same road and deliver completely different experiences. That's true in taxis. It's true in organizations.</p>
-<p class="story-p">And you learn what it feels like to be invisible. To have people look through you. To be defined by what you do instead of who you are.</p>
-<p class="story-p">That last lesson took me twenty years to fully understand.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Long Road Between</h4>
-<p class="story-p">From that taxi, I somehow - through a combination of stubbornness, luck, and a few people who believed in me more than I believed in myself - built a career in operations and transformation.</p>
-<p class="story-p">Multiple countries across APAC and other regions. Multi-million budgets and P&Ls from different organizations. Brands that most people would recognize. Teams that were broken and needed rebuilding. Migrations that crossed continents and cultures.</p>
-<p class="story-p">I went from driving people across Manila to leading people across borders.</p>
-<p class="story-p">But here's what I need you to understand: the taxi didn't just come before the career. The taxi <strong>built</strong> the career. Every skill I developed on that front seat - the reading of people, the earning of trust, the understanding that the driver matters more than the route - became the foundation for how I lead transformation.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Framework That Nobody Planned</h4>
-<p class="story-p">Looking back, I can see my entire journey through a pattern I didn't recognize while I was living it.</p>
-<p class="story-p"><strong>OWN.</strong> In that taxi, I had to own my reality. No sugarcoating. No pretending I was somewhere else in life. I was a taxi driver. That was the truth. And the moment I stopped being ashamed of it and started being curious about what it could teach me - everything shifted.</p>
-<p class="story-p"><strong>PIVOT.</strong> The pivot wasn't dramatic. It wasn't a movie scene where I threw down the keys and declared I'd conquer the world. It was slow. One decision at a time. One application. One interview. One small step that felt terrifying and looked insignificant. But each one had direction.</p>
-<p class="story-p"><strong>EXCEED.</strong> Every time I thought I'd hit my ceiling - first real corporate job, first management role, first international assignment - there was another ceiling above it. Exceeding isn't about ambition. It's about refusing to accept that the current ceiling is the final one. The taxi driver was told his ceiling was the taxi. It wasn't.</p>
-<p class="story-p"><strong>INTERNALIZE.</strong> This is the phase that took the longest. Making the transformation part of who I am - not just what my resume says. The taxi driver who became a transformation leader isn't two different people. He's one person who internalized every lesson from every phase and carried them all forward.</p>
-<p class="story-p"><strong>SCALE.</strong> Now, with OPTIMA PRAXIS, I'm scaling what I've learned. Not just telling the story - but building it into a system that helps others find their own path from pavement to platform. Individuals who feel stuck. Teams that are underperforming. Executives who've lost their edge. Organizations that need transformation that actually lasts.</p>
-<p class="story-p">That framework was not designed in a conference room. I lived it on the road.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">Why This Matters to You</h4>
-<p class="story-p">You might be reading this from a corner office. Or from a cubicle you've outgrown. Or from a season of your career that feels like a dead end.</p>
-<p class="story-p">Wherever you are - you're on the pavement. And there's a platform waiting.</p>
-<p class="story-p">Not the kind someone gives you. The kind you build. One owned truth at a time. One deliberate pivot at a time. One broken ceiling at a time.</p>
-<p class="story-p">I know because I built mine. And the foundation was a taxi in Manila.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">What I'm Doing Now</h4>
-<p class="story-p">Today, I run <strong>OPTIMA PRAXIS</strong> - a consulting and speaking practice built on the belief that transformation isn't about motivation. It's about method.</p>
-<p class="story-p">I work with individuals finding their footing, teams finding their rhythm, executives finding their honesty, and organizations finding their future.</p>
-<p class="story-p">Not because I read about transformation in a book.</p>
-<p class="story-p">Because I drove through it. Literally.</p>
-<hr style="border:none;border-top:1px solid #E5E7EB;margin:2rem 0;">
-<p class="story-p">If your organization is navigating change - or if you're personally in a season of transition - I'd welcome the conversation.</p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-lost-and-found" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image">
-    <img loading="lazy" src="images/image_25.jpg" width="1280" height="727" alt="Lost Found Searching signpost" style="width:100%;height:auto;display:block;">
-    <p style="text-align:right;font-size:0.7rem;color:#9CA3AF;padding:0.35rem 1rem;margin:0;background:#f9f9f9;">Image by <a href="https://pixabay.com/users/janbaby-3005373/" style="color:#6B7280;" target="_blank">Jan Alexander</a> from <a href="https://pixabay.com/" style="color:#6B7280;" target="_blank">Pixabay</a></p>
-  </div>
-
-  
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 002 &middot; The Falls</div>
-    <h2 class="story-article-title">Lost and Found</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">I need to tell you something that most people on LinkedIn won't.</p>
-<p class="story-p">I lost. A lot.</p>
-<p class="story-p">Not the kind of "I failed forward" story that looks great on a motivational slide. I mean the kind of loss that keeps you staring at the ceiling at 3 AM, wondering where it all went.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Losses</h4>
-<p class="story-p">I spent over two decades building a career across multiple countries. I contributed to managing multi-million budgets and P&Ls from different organizations across APAC and other regions. I worked with brands that most professionals would put at the top of their dream list.</p>
-<p class="story-p">And then it unraveled.</p>
-<p class="story-p">Lost employments. Not one. Multiple. Some I saw coming. Some blindsided me. Each one chipped away at something I didn't know was fragile. My identity.</p>
-<p class="story-p">Lost investments. Money I worked years to earn, gone in decisions I thought were smart but turned out to be lessons I wasn't ready for.</p>
-<p class="story-p">Lost career. Not the resume. That still looked impressive on paper. But the trajectory, the momentum, the sense that I was building toward something. That disappeared.</p>
-<p class="story-p">Lost meaning. This one was the hardest. Because when you tie your worth to your title, your salary, your brand affiliations, and those get stripped away, you're left standing in front of a mirror asking: <em>Who am I without all of that?</em></p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Silence Between the Losses</h4>
-<p class="story-p">Here's what nobody talks about.</p>
-<p class="story-p">Between each loss, there's a silence. A space where you're not failing and you're not succeeding. You're just... stuck. And in that silence, you hear every voice. Your own. Your family's. Society's. Telling you that you should have done better. That you should have known better.</p>
-<p class="story-p">I sat in that silence for a long time.</p>
-<p class="story-p">I replayed every decision. Every pivot I didn't make. Every warning sign I ignored because I was too proud, too busy, or too invested in the version of success I thought I was supposed to chase.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Moment It Shifted</h4>
-<p class="story-p">I won't pretend there was one dramatic turning point. That's not how real transformation works.</p>
-<p class="story-p">It was slow. Messy. Nonlinear.</p>
-<p class="story-p">But somewhere in the middle of all that loss, I started noticing something. A pattern. Not just in my own story, but in the stories of the people around me. Colleagues who got restructured. Executives who burned out. Teams that went through change programs and came out more broken than before.</p>
-<p class="story-p">The pattern was this: <strong>everybody was told to change, but nobody was shown how to own the change.</strong></p>
-<p class="story-p">We were given motivational quotes instead of structured pathways. We were told to "embrace the disruption" without being given the tools to navigate it. We were sent to workshops that made us feel good on Friday and lost by Monday.</p>
-<p class="story-p">And I thought, after everything I've lost, after everything I've seen across different countries and over two decades, maybe this is the one thing I can actually fix.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Framework Nobody Asked For (But Everyone Needs)</h4>
-<p class="story-p">I didn't set out to build a framework. I set out to make sense of my own mess.</p>
-<p class="story-p">But as I mapped my journey, and the journeys of every team, leader, and organization I'd worked with, five stages kept appearing:</p>
-<p class="story-p"><strong>Own</strong> your reality. Stop pretending everything is fine. Look at where you actually are, not where your LinkedIn profile says you are.</p>
-<p class="story-p"><strong>Pivot</strong> your direction. Not a panic move. A deliberate, strategic shift based on what you've learned. Especially from what you've lost.</p>
-<p class="story-p"><strong>Exceed</strong> your limits. Not through hustle culture. Through clarity, structure, and the discipline to push past the comfortable.</p>
-<p class="story-p"><strong>Internalize</strong> the change. Make it part of who you are, not just what you do on a good day. This is where most transformation programs fail. They stop at the workshop.</p>
-<p class="story-p"><strong>Scale</strong> the impact. Take what works for you and expand it. To your team, your organization, your community.</p>
-<p class="story-p">I gave it a name. Not because it needed a clever one, but because the people I was helping needed a map. And a map needs labels.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">Why I'm Telling You This</h4>
-<p class="story-p">Because today, I'm officially stepping into a new chapter.</p>
-<p class="story-p">I've launched <strong>OPTIMA PRAXIS</strong>, a consulting and speaking practice built on one belief: transformation isn't motivation. It's method.</p>
-<p class="story-p">I'm not here to give you goosebumps for an hour and disappear. I'm here to help individuals find their footing, teams find their rhythm, executives find their edge, and organizations find their future.</p>
-<p class="story-p">Not because I have all the answers. But because I've lived the questions. The hard ones. The embarrassing ones. The 3 AM ones. And I've built something real from the rubble.</p>
-<h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">If This Sounds Familiar</h4>
-<p class="story-p">If you're in that silence right now, between losses, between chapters, between the person you were and the person you're becoming, I want you to know something.</p>
-<p class="story-p">You're not broken. You're in transition. And transition, when it's structured, becomes transformation.</p>
-<p class="story-p">That's not a tagline. That's my life.</p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-career-kit">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" style="width:100%;height:300px;display:block;background:#0d0d0d">
-          <defs>
-            <linearGradient id="vbBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0d0d0d"/><stop offset="100%" stop-color="#150808"/></linearGradient>
-            <linearGradient id="vbBag" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#1e1212"/><stop offset="100%" stop-color="#2a1515"/></linearGradient>
-            <linearGradient id="vbGlow" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#E52235" stop-opacity="0"/><stop offset="50%" stop-color="#E52235" stop-opacity="0.06"/><stop offset="100%" stop-color="#E52235" stop-opacity="0"/></linearGradient>
-            <filter id="vbShadow"><feDropShadow dx="0" dy="10" stdDeviation="20" flood-color="#E52235" flood-opacity="0.12"/></filter>
-            <filter id="vbGlowF"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-          </defs>
-          <rect width="1200" height="300" fill="url(#vbBg)"/>
-          <rect x="300" y="0" width="600" height="300" fill="url(#vbGlow)"/>
-          <circle cx="80" cy="150" r="180" fill="none" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.07"/>
-          <circle cx="80" cy="150" r="120" fill="none" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.05"/>
-          <circle cx="1120" cy="150" r="180" fill="none" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.07"/>
-          <circle cx="1120" cy="150" r="120" fill="none" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.05"/>
-          <ellipse cx="600" cy="258" rx="130" ry="10" fill="#E52235" fill-opacity="0.05"/>
-          <rect x="480" y="88" width="240" height="155" rx="20" fill="url(#vbBag)" filter="url(#vbShadow)"/>
-          <rect x="480" y="88" width="240" height="155" rx="20" fill="none" stroke="#E52235" stroke-width="1.2" stroke-opacity="0.35"/>
-          <rect x="480" y="138" width="240" height="1" fill="#E52235" fill-opacity="0.08"/>
-          <rect x="480" y="178" width="240" height="1" fill="#E52235" fill-opacity="0.06"/>
-          <rect x="480" y="86" width="240" height="24" rx="12" fill="#1a1010"/>
-          <rect x="480" y="86" width="240" height="24" rx="12" fill="none" stroke="#E52235" stroke-width="1" stroke-opacity="0.4"/>
-          <g fill="#E52235" fill-opacity="0.4"><circle cx="505" cy="98" r="2.5"/><circle cx="521" cy="98" r="2.5"/><circle cx="537" cy="98" r="2.5"/><circle cx="553" cy="98" r="2.5"/><circle cx="569" cy="98" r="2.5"/><circle cx="585" cy="98" r="2.5"/><circle cx="601" cy="98" r="2.5"/><circle cx="617" cy="98" r="2.5"/><circle cx="633" cy="98" r="2.5"/><circle cx="649" cy="98" r="2.5"/><circle cx="665" cy="98" r="2.5"/><circle cx="681" cy="98" r="2.5"/><circle cx="697" cy="98" r="2.5"/></g>
-          <rect x="591" y="90" width="18" height="16" rx="5" fill="#E52235" filter="url(#vbGlowF)"/>
-          <rect x="596" y="94" width="8" height="8" rx="2.5" fill="#ff8090"/>
-          <path d="M 535 88 Q 535 56 600 56 Q 665 56 665 88" fill="none" stroke="#2a1515" stroke-width="12" stroke-linecap="round"/>
-          <path d="M 535 88 Q 535 56 600 56 Q 665 56 665 88" fill="none" stroke="#E52235" stroke-width="2" stroke-linecap="round" stroke-opacity="0.5"/>
-          <circle cx="524" cy="170" r="30" fill="#160a0a" stroke="#E52235" stroke-width="1.2" stroke-opacity="0.45"/>
-          <circle cx="524" cy="170" r="22" fill="#0d0505" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.25"/>
-          <ellipse cx="517" cy="162" rx="8" ry="5" fill="white" fill-opacity="0.06" transform="rotate(-25,517,162)"/>
-          <text x="524" y="175" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#E52235" fill-opacity="0.85">K</text>
-          <rect x="560" y="128" width="18" height="63" rx="5" fill="#160a0a" stroke="#E52235" stroke-width="1.2" stroke-opacity="0.45"/>
-          <rect x="560" y="128" width="18" height="22" rx="5" fill="#E52235" fill-opacity="0.65"/>
-          <rect x="564" y="124" width="10" height="12" rx="3" fill="#c41c2d"/>
-          <text x="569" y="208" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#E52235" fill-opacity="0.85">I</text>
-          <rect x="592" y="120" width="10" height="67" rx="4" fill="#160a0a" stroke="#E52235" stroke-width="1" stroke-opacity="0.4"/>
-          <ellipse cx="597" cy="120" rx="7" ry="14" fill="#1e1010" stroke="#E52235" stroke-width="1" stroke-opacity="0.4"/>
-          <rect x="614" y="130" width="20" height="60" rx="8" fill="#160a0a" stroke="#E52235" stroke-width="1.2" stroke-opacity="0.45"/>
-          <rect x="619" y="130" width="10" height="14" rx="3" fill="#E52235" fill-opacity="0.4"/>
-          <ellipse cx="672" cy="175" rx="28" ry="20" fill="#160a0a" stroke="#E52235" stroke-width="1.2" stroke-opacity="0.45"/>
-          <ellipse cx="672" cy="175" rx="20" ry="13" fill="#0d0505" stroke="#E52235" stroke-width="0.5" stroke-opacity="0.25"/>
-          <text x="672" y="180" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#E52235" fill-opacity="0.85">T</text>
-          <line x1="698" y1="130" x2="706" y2="230" stroke="#E52235" stroke-width="1.5" stroke-opacity="0.3" stroke-linecap="round"/>
-          <text x="55" y="188" font-family="Georgia,serif" font-size="90" font-weight="700" fill="white" fill-opacity="0.04" letter-spacing="-3">KIT</text>
-          <text x="55" y="106" font-family="Arial,sans-serif" font-size="11" fill="#E52235" fill-opacity="0.7" letter-spacing="4" font-weight="600">YOUR CAREER</text>
-          <line x1="55" y1="116" x2="255" y2="116" stroke="#E52235" stroke-width="1" stroke-opacity="0.25"/>
-          <text x="55" y="152" font-family="Georgia,serif" font-size="23" font-weight="700" fill="white" fill-opacity="0.85">Knowledge.</text>
-          <text x="55" y="182" font-family="Georgia,serif" font-size="23" font-weight="700" fill="white" fill-opacity="0.85">Influence.</text>
-          <text x="55" y="212" font-family="Georgia,serif" font-size="23" font-weight="700" fill="#E52235">Trust.</text>
-          <text x="55" y="237" font-family="Arial,sans-serif" font-size="11" fill="white" fill-opacity="0.3" letter-spacing="2" font-style="italic">Three items. Non-negotiable.</text>
-          <text x="822" y="106" font-family="Arial,sans-serif" font-size="11" fill="#E52235" fill-opacity="0.7" letter-spacing="4" font-weight="600">CAREER ESSENTIALS</text>
-          <line x1="822" y1="116" x2="1148" y2="116" stroke="#E52235" stroke-width="1" stroke-opacity="0.25"/>
-          <text x="822" y="152" font-family="Georgia,serif" font-size="15" fill="white" fill-opacity="0.55" font-style="italic">"You cannot buy influence.</text>
-          <text x="822" y="175" font-family="Georgia,serif" font-size="15" fill="white" fill-opacity="0.55" font-style="italic">You cannot download it.</text>
-          <text x="822" y="198" font-family="Georgia,serif" font-size="15" fill="white" fill-opacity="0.55" font-style="italic">You build it."</text>
-          <text x="822" y="225" font-family="Arial,sans-serif" font-size="12" fill="#E52235" fill-opacity="0.75" letter-spacing="1">BLAS RAMOS</text>
-        </svg></div>
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 004 &middot; The Builds</div>
-    <h2 class="story-article-title">Your Career KIT: Knowledge, Influence, and Trust</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">Are you someone like me who always carries a kikay KIT?</p>
-        <p class="story-p">You know what I mean. That small bag tucked inside your bag. The one with the lip balm, the compact powder, the hand sanitizer, the small comb, maybe a safety pin or two. The kikay kit is not glamorous. It is practical. You built it over time, piece by piece, because life taught you that you will need it when you least expect to.</p>
-        <p class="story-p">I carry one too. Mine does not fit in a bag. It fits in how I show up every single day. And I call it my Career KIT.</p>
-        <p class="story-p"><strong>K for Knowledge. I for Influence. T for Trust.</strong></p>
-        <p class="story-p">Three items. Non-negotiable. The ones I reach for when the moment calls for it, and the ones I have watched other leaders forget to pack.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">K. Knowledge.</h4>
-        <p class="story-p">Not a degree. Not a title. Not the number of seminars attended or certifications earned. Knowledge, in the Career KIT sense, is the kind you keep updating. It is curiosity turned into habit.</p>
-        <p class="story-p">I have met brilliant people with impressive credentials who stopped learning the moment they got the promotion. And I have met people with modest backgrounds who became irreplaceable simply because they never stopped asking questions. They read. They listened. They stayed uncomfortable on purpose.</p>
-        <p class="story-p">Your knowledge is the foundation of everything else in the KIT. Without it, the other two have nothing to stand on. Ask yourself today: when was the last time you learned something that challenged what you already believed?</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">I. Influence.</h4>
-        <p class="story-p">This is the one people misunderstand the most. Influence is not authority. You do not need a title to have it. I have seen floor supervisors move an entire organization with one well-placed conversation. I have also seen executives with every badge and privilege struggle to get a single person to truly follow them.</p>
-        <p class="story-p">Influence is earned in small moments. It is the way you speak about others when they are not in the room. It is whether people come to you when things go wrong, not just when things are going well. It is consistency between what you say and what you do, repeated so many times that people stop noticing the effort and simply start trusting the direction.</p>
-        <p class="story-p">You cannot buy influence. You cannot download it. You build it, slowly, through every interaction either adding to it or quietly taking from it.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">T. Trust.</h4>
-        <p class="story-p">This is the most valuable item in the KIT, and the most fragile.</p>
-        <p class="story-p">Trust is the currency of every career. Not money, not connections, not even performance reviews. Trust. Because when people trust you, they give you opportunities before you are fully ready. They defend you when you are not in the room. They follow you into uncertainty because they have seen how you handle it before.</p>
-        <p class="story-p">And trust, once broken, takes far longer to rebuild than it took to earn. I know this personally. There were seasons in my career where I had to rebuild trust from near zero, and those were the hardest and most educational seasons of my life. What I learned is this: you rebuild trust the same way you built it the first time. One honest conversation, one kept promise, one moment of accountability at a time.</p>
-        <p class="story-p">There are no shortcuts.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Retouch.</h4>
-        <p class="story-p">Here is what I love most about the kikay kit analogy. Nobody uses their kit once and considers themselves done. You retouch. You check. You refresh because the day wears on you, because situations arise, because you want to remain at your best throughout, not just at the start.</p>
-        <p class="story-p">Your Career KIT works the same way.</p>
-        <p class="story-p">Knowledge needs constant refreshing. The world changes fast and what served you last year may not serve you next year. Influence needs tending. Relationships drift when left unattended. Trust needs protecting. One careless action can undo months of careful building.</p>
-        <p class="story-p">So check your KIT. Not once a year during performance review season. Not when a crisis forces you to. Regularly. Honestly. With the same attention you give to the small bag you never leave home without.</p>
-        <p class="story-p"><strong>Because your career, like your face, deserves your best every single day.</strong></p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-creating-immediate-impact">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image"><img loading="lazy" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80" width="1200" height="800" alt="Boardroom meeting" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;"></div>
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 005 &middot; The Builds</div>
-    <h2 class="story-article-title">What I Learned About Creating Immediate Impact</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">Five times. Five organizations. Five mandates that each began the same way: walk into a local or regional team, understand how they work, and build a bridge that connects them to a global standard without losing what made them good in the first place.</p>
-        <p class="story-p">Five organizations. Three continents. Industries spanning telecommunications, financial technology, global outsourcing, and enterprise services. Different cultures, different starting points. The same core challenge every time: <strong>how do you move a team from where they are to where the world expects them to be, without breaking them in the process?</strong></p>
-        <p class="story-p">What I learned across five cross-border migrations is this: the fastest way to create impact in a new environment is not to arrive with answers. It is to arrive with the right questions.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Migration Mindset</h4>
-        <p class="story-p">Every migration I led, whether of people, processes, or platforms, required the same first move: map what actually exists, not what the documentation says exists. The gap between the two is always where the real work lives. In one APAC-wide transition, that gap had cost the previous team eighteen months. We closed it in six weeks by refusing to inherit assumptions.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Transition Test</h4>
-        <p class="story-p">Transitions are won or lost in the first thirty days. Not because thirty days is enough time to solve anything, but because it is exactly enough time to signal what kind of leader you are. Do you listen before you speak? Do you protect people through uncertainty, or leave them to absorb it alone? Do you deliver something small and visible before promising something large and distant? People remember how you enter. Make it count.</p>
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Transformation Standard</h4>
-        <p class="story-p">Transformation is the one that people most often get wrong. They treat it as a project with a start and end date. The organizations I helped elevate to global practice standards understood something different: <strong>transformation is a culture shift, not a calendar item.</strong> It requires someone willing to hold the standard even when the pressure to revert is loudest. That is the work. That is always the work.</p>
-        <p class="story-p">Five migrations. Five transitions. Five transformations. Each one different in context, identical in principle. Show up prepared. Move with intention. Hold the line on quality. Never confuse activity with progress.</p>
-        <p class="story-p"><strong>The leaders who create immediate impact are not the ones who move the fastest. They are the ones who move in the right direction from the very first step.</strong></p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-75-to-95-sla">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image"><img loading="lazy" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80" width="1200" height="800" alt="Team collaboration" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;"></div>
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 006 &middot; Execution</div>
-    <h2 class="story-article-title">From 75% to 95% SLA: How I Rebuilt a Broken Service Delivery Machine</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">When I inherited the team, the numbers told one story. The people told another, and it was far more urgent.</p>
-        <p class="story-p">SLA compliance was at 75%. That sounds like a performance problem. But when I spent my first two weeks truly listening to the consultants, the team leads, and yes, the frustrated clients, I realized it was a people problem disguised as a process problem. Morale was at rock bottom. Accountability had no structure. Handoffs between teams were chaotic. And the people who cared most were burning out the fastest.</p>
-        <p class="story-p">My first decision was counterintuitive: I slowed down before I sped up. Instead of immediately overhauling systems, I rebuilt trust first. I held individual conversations with every team member. I asked them what was broken, what they needed, and what they would fix if they were in charge. The answers were remarkably consistent, and remarkably actionable.</p>
-        <p class="story-p">We then restructured roles around strengths, not just headcount. We introduced clear escalation paths and accountability frameworks that removed ambiguity from every handoff point. We invested in competency development, not generic training, but targeted skill-building matched to each consultant&rsquo;s growth path. We celebrated small wins loudly and addressed failures privately but directly.</p>
-        <p class="story-p">Within 90 days, SLA compliance stood at 95%, and we held it throughout the engagement. Costs dropped by 25%. Client satisfaction scores rose. And client revenue grew 15%+ year over year, not through sales effort, but through the reputation that we had rebuilt from the inside out.</p>
-        <p class="story-p"><strong>The most expensive mistake an organization can make is treating a people problem like a process problem.</strong> Systems do not deliver. People do. Fix the people: their confidence, their clarity, their capability. The numbers will follow. Every time.</p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-letter-to-nanay">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 003 &middot; The Rises</div>
-    <h2 class="story-article-title">A Letter to Nanay: The Light That Guided Us Home</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p"><em>Before the boardrooms, before the P&amp;Ls, before the reinventions and the rebuilds. There was Nanay.</em></p>
-
-        <div class="nanay-float-layout">
-          <figure class="nanay-wrap-portrait">
-            <img loading="lazy" src="images/image_26.jpg" width="480" height="608" alt="Nanay Loring" style="display:block;">
-          </figure>
-          <p class="story-p">She was not a woman of titles or credentials. She did not sit in boardrooms or lead organizations. But she led something far more consequential: a family held together by nothing but faith, sacrifice, and an unshakeable belief that her children would rise beyond whatever circumstance surrounded them.</p>
-          <p class="story-p">I have spent twenty years in the language of strategy and performance. ROI. SLA. P&amp;L. EBITDA. But the vocabulary that shaped me most was spoken in a small home, in quiet moments: be honest, work hard, pray always, serve others, never forget where you came from. These were not slogans. They were her daily practice.</p>
-          <p class="story-p">Every leadership principle I carry, from resilience in the face of failure to service before self to the relentless belief that people can rise, I first saw demonstrated in her. When resources were scarce, she was creative. When circumstances were hard, she was steady. When we doubted, she believed on our behalf until we found our own belief again.</p>
-          <p class="story-p">I write about transformation for a living. I help organizations change. But the first transformation I ever witnessed, the one that made everything else possible, was watching a woman with very little build children with so much. That is not a business case study. That is a miracle.</p>
-          <div style="clear:both;"></div>
-        </div>
-
-        <p class="story-p">Nanay, this letter is long overdue. Every stage I stand on, every leader I help, every life I have the privilege of touching carries your fingerprints. Thank you for working with your hands so we could work with our minds. Thank you for the sacrifices we only understood years later. Thank you for being our first and greatest teacher. <strong>For the glory of God, and for you.</strong></p>
-
-        <div class="nanay-poem">
-          <p class="nanay-poem-title">My NANAY LORING</p>
-          <div class="nanay-poem-lines">
-            <p><span class="nanay-letter">N</span> - Nine months you lovingly carried us in your womb</p>
-            <p><span class="nanay-letter">A</span> - At the last minute, you brought us to this world and to our home</p>
-            <p><span class="nanay-letter">N</span> - Nothing we knew in life since the day we were born. But</p>
-            <p><span class="nanay-letter">A</span> - At every step we made, your light guided our path to get us through</p>
-            <p><span class="nanay-letter">Y</span> - Years of your life dedicated to us and consumed but you expect nothing in return</p>
-          </div>
-          <p class="nanay-poem-close">Thank you for the life, NANAY!</p>
-        </div>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-3-lessons-leadership">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-hero-image"><img loading="lazy" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80" width="1200" height="800" alt="A team working through a leadership discussion" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;"></div>
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 007 &middot; The Builds</div>
-    <h2 class="story-article-title">3 Lessons in Leadership</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <p class="story-p">Leadership is not a title. It is a series of choices made in real moments. Over two decades of leading teams across APAC and global markets, three lessons have shaped who I am as a leader and as a person. These are not theories from a textbook. They are lived experiences that transformed how I show up every day.</p>
-
-        <div class="lessons-grid">
-
-          <div class="lesson-card">
-            <img loading="lazy" class="lesson-card-img" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80" width="800" height="534" alt="ALL IN - Trust and commitment in leadership" />
-            <div class="lesson-card-body">
-              <p class="lesson-number">Lesson 01</p>
-              <h4 class="lesson-title">&ldquo;ALL IN&rdquo;</h4>
-              <p class="lesson-body">When someone moves from one company to another, their only real investment is the time spent preparing for interviews. A hiring manager, however, takes a significant risk, betting <em>all in</em> on a person they've only just met.</p>
-              <p class="lesson-body" style="margin-top:0.9rem;">My former boss took that bet on me, and she backed it up with her unequivocal trust and support. She was behind me every step of the way. For that belief in me, I will always be grateful. Great leadership starts with the courage to bet on people, and then standing firmly behind that bet.</p>
-            </div>
-          </div>
-
-          <div class="lesson-card">
-            <img loading="lazy" class="lesson-card-img" src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80" width="800" height="533" alt="Be in the driver's seat - leadership in action" />
-            <div class="lesson-card-body">
-              <p class="lesson-number">Lesson 02</p>
-              <h4 class="lesson-title">Be in the Driver&rsquo;s Seat</h4>
-              <p class="lesson-body">During a 2014 visit to Manila, I had the opportunity to meet with our former CEO and current COO. When asked about the APAC region, they described a remarkable transformation. Our former CEO didn&rsquo;t mince words, calling the situation before I joined a <em>&ldquo;disaster,&rdquo;</em> a sentiment our current COO echoed.</p>
-              <p class="lesson-body" style="margin-top:0.9rem;">This turnaround happened because leadership took the driver&rsquo;s seat and actively guided the team, and equally because team members got behind the wheel and took control of their own progress. <strong>Leaders must make things happen, not just wait for them to occur.</strong></p>
-            </div>
-          </div>
-
-          <div class="lesson-card">
-            <img loading="lazy" class="lesson-card-img" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80" width="800" height="1198" alt="Lead with the heart and the head" />
-            <div class="lesson-card-body">
-              <p class="lesson-number">Lesson 03</p>
-              <h4 class="lesson-title">Lead with the Heart <em>and</em> the Head</h4>
-              <p class="lesson-body">I was puzzled when I first saw the phrase <em>&ldquo;lead with the heart and the head&rdquo;</em> in a LinkedIn post by a former CEO of a fintech company. I had to deeply reflect on its meaning.</p>
-              <p class="lesson-body" style="margin-top:0.9rem;">I realized a leader&rsquo;s role isn&rsquo;t just about steering a company toward transformation. It&rsquo;s about positively impacting people&rsquo;s lives through every interaction. We first met briefly in a cafeteria in Europe; months later in Manila, he remembered me clearly, even though I was far below him in the hierarchy. That taught me: <strong>a leader&rsquo;s title is temporary, but the impact we have on people is lasting.</strong> People remember us for how we interact with them, not what our position was.</p>
-            </div>
-          </div>
-
-        </div>
-
-        <p class="story-p" style="margin-top:2rem; font-style:italic; border-left:3px solid rgba(229,34,53,0.6); padding-left:1.25rem; color:var(--text);">These three lessons, <strong>Audacity</strong>, <strong>Charge</strong>, and <strong>Touch</strong>, are the <strong style="color:#e52235;">ACT</strong> of leadership: the lived convictions that drive OPTIMA PRAXIS.</p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
-
-<div class="story-overlay" id="story-breaking-the-barriers">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 008 &middot; The Rises</div>
-    <h2 class="story-article-title">Breaking the Barriers</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <div class="btb-event-photo" style="margin-bottom:2.5rem; border-radius:8px; overflow:visible; box-shadow:0 12px 40px rgba(11,23,48,0.15);">
-        <img loading="lazy" src="images/image_27.jpg" width="1400" height="381" alt="Breaking the Barriers - Group photo with participants" style="width:100%; height:auto; display:block;" onerror="this.src='https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=900&q=80'">
-      </div>
-
-      <p class="story-p"><em>What does it actually take to break through the invisible walls that keep individuals and organizations from reaching their full potential?</em> That was the central question when a room full of logistics professionals gathered for a two-day speaking and management consulting engagement, not just to hear an answer, but to confront the barriers they had been carrying without naming them.</p>
-
-      <p class="story-p">Invited to speak for a logistics company navigating the relentless demands of supply chain operations, I walked into a room filled with people who were already working hard. The challenge was never effort. <strong>The challenge was what was happening between their ears and between departments.</strong></p>
-
-      <h4 style="font-family:'Playfair Display',serif; font-size:1.4rem; color:var(--navy); margin:2rem 0 1rem; font-weight:600;">The Barrier You Cannot Ship Around</h4>
-
-      <p class="story-p">In logistics, the word <em>barrier</em> usually means a physical one: a customs delay, a port congestion, a broken supply chain. But the most costly barriers in any organization are rarely on the manifest. They live in the mindset of the people moving the cargo.</p>
-
-      <p class="story-p">I asked the room a simple question: <strong>"What is the one thing you know you should do differently, but haven't?"</strong> The silence that followed was not emptiness. It was recognition. Because every person in that room had an answer. They had always had an answer. The barrier was not knowledge. It was the permission to act on it.</p>
-
-      <p class="story-p">In operations as complex as logistics, the cost of a fixed mindset is compounded daily. A team that cannot adapt its thinking cannot adapt its routes, its processes, or its people. <strong>Breaking the barrier begins with the willingness to ask, and the courage to act.</strong> Not someday. Today.</p>
 
 
-      <div style="display:flex; flex-direction:column; gap:1rem; margin:2rem 0;">
-        <div style="display:flex; gap:1.2rem; align-items:flex-start; padding:1.25rem 1.5rem; background:rgba(11,23,48,0.04); border-radius:8px; border-left:3px solid var(--red);">
-          <span style="font-family:'Playfair Display',serif; font-size:1.8rem; font-weight:700; color:#C41E2A; line-height:1; min-width:2rem;">1</span>
-          <div><strong style="color:var(--navy); display:block; margin-bottom:0.3rem;">From fixed to open.</strong> <span style="color:var(--text-mid);">The first barrier is always the hardest to name because it lives inside us. A mindset closed to possibility cannot see a path forward, but one willing to question, receive feedback, and adapt finds routes where others see only walls.</span></div>
-        </div>
-        <div style="display:flex; gap:1.2rem; align-items:flex-start; padding:1.25rem 1.5rem; background:rgba(11,23,48,0.04); border-radius:8px; border-left:3px solid var(--red);">
-          <span style="font-family:'Playfair Display',serif; font-size:1.8rem; font-weight:700; color:#C41E2A; line-height:1; min-width:2rem;">2</span>
-          <div><strong style="color:var(--navy); display:block; margin-bottom:0.3rem;">From lone to linked.</strong> <span style="color:var(--text-mid);">The biggest barriers fall when people stop solving in isolation. Your colleague's problem is your bottleneck. Connect, align, and move together.</span></div>
-        </div>
-        <div style="display:flex; gap:1.2rem; align-items:flex-start; padding:1.25rem 1.5rem; background:rgba(11,23,48,0.04); border-radius:8px; border-left:3px solid var(--red);">
-          <span style="font-family:'Playfair Display',serif; font-size:1.8rem; font-weight:700; color:#C41E2A; line-height:1; min-width:2rem;">3</span>
-          <div><strong style="color:var(--navy); display:block; margin-bottom:0.3rem;">From waiting to acting.</strong> <span style="color:var(--text-mid);">Permission is overrated. If you know the right thing to do, the only remaining question is when. The answer is now.</span></div>
-        </div>
-      </div>
 
-      <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.4); padding-left:1.25rem; font-style:italic; color:var(--text-mid);">The room those two days was not a logistics company. It was a team of people who had been given permission, perhaps for the first time, to name what was slowing them down. That is always the first barrier. And it is always the most important one to break.</p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
 
-<div class="story-overlay" id="story-origin-of-opxis" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <a class="nav-brand" onclick="closeStory()" style="cursor:pointer;text-decoration:none;">BLAS RAMOS</a>
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  
-  <header class="story-article-header">
-    <div class="story-article-cat">Entry 009 &middot; The Rises</div>
-    <h2 class="story-article-title">I Was the Case Study Before I Became the Framework.</h2>
-    <div class="story-article-meta">BLAS RAMOS</div>
-  </header>
-  <div class="story-article-body">
-    <div class="nanay-float-layout">
-          <figure class="nanay-wrap-portrait">
-            <img loading="lazy" src="images/image_28.jpg" width="800" height="533" alt="Jeepney - a symbol of resilience, journey, and rebuilding">
-          </figure>
-        <p class="story-p">This is not a motivational article. I'm not going to tell you to "embrace the journey" or "trust the process." Those lines are for people who are comfortable. This is for the ones who aren't.</p>
-        <p class="story-p">This is a record of what happened to me. What broke. What it cost. And the exact moves that changed the story.</p>
-          <div style="clear:both;"></div>
-        </div>
 
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">The Wreckage That Became the Foundation</h4>
-        <p class="story-p">Retrenched twice. Not laid off. Retrenched. The kind where a company restructures and your role just disappears. The first time, I thought it was them. The second time, I had to ask harder questions about me.</p>
-        <p class="story-p">Forced to resign four times. Sometimes because of politics. Sometimes because I refused to play along with what I knew was wrong. Once because I fought a battle I was right about but lost anyway. It cost me time, money, and a piece of my confidence I had to rebuild from scratch.</p>
-        <p class="story-p">Twice called out by people above me for refusing to look the other way. Not for corruption. Not for incompetence. For choosing to do what was right. It broke me. It crushed me. It cursed me. But it never changed what I knew to be true.</p>
-        <p class="story-p">Bankrupt. Not metaphorically. Businesses I built, invested in, believed in. Gone. Millions in losses. Credit cards maxed out. Years of debt I carried quietly. A version of life I had planned that simply did not happen.</p>
-        <p class="story-p">And through all of it, a family watching. Depending. And somehow still believing.</p>
 
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">Five Moves. One Framework. The One That Rebuilt Everything.</h4>
-        <p class="story-p">I'm not going to pretend there was a clean turning point. There wasn't. It was a series of small, unglamorous decisions made in hard circumstances. But looking back, five things changed everything. They became the foundation of the method I now hand to others.</p>
 
-        <p class="story-p"><strong>O - OWN: I Owned the Truth That the Old Me Was No Longer Enough.</strong><br>
-        When the market no longer needed the version of me that existed, I didn't wait for someone to train me. I found the gaps myself. I studied. I enrolled. I asked for feedback I wasn't ready to hear. Reskilling isn't a program you attend. It's a decision you make about who you're willing to become.</p>
 
-        <p class="story-p"><strong>P - PIVOT: I Changed Direction When Everything Said Stay the Course.</strong><br>
-        This one was harder. Some of what I knew was just wrong. Some of my habits were holding me back. Some of my leadership assumptions were outdated. I had to strategically redirect - not just push harder in the wrong direction, but deliberately change course. That process is uncomfortable. It's also non-negotiable.</p>
 
-        <p class="story-p"><strong>X - EXCEED: I Went Beyond Being Right. I Learned to Be Wise.</strong><br>
-        I used to believe that being right was enough. It's not. I had to retool how I navigated organizations. Not to become political, but to become wiser. To understand systems. To see what was actually happening versus what was being said. To build alliances without losing integrity.</p>
 
-        <p class="story-p"><strong>I - INTERNALIZE: I Made Humility My New Operating System.</strong><br>
-        There is a version of pride that prevents recovery. I had it. It took real loss to break it. Financial. Professional. Personal. Humility isn't self-deprecation. It's an honest look at where you are and what you still need. I internalized that truth until it became part of who I am, not just a lesson I learned.</p>
 
-        <p class="story-p"><strong>S - SCALE: I Multiplied by Learning from Those Who Already Walked the Road.</strong><br>
-        This one changed my trajectory faster than anything else. I stopped pretending I had it figured out and started seeking people who had walked harder roads and come out with wisdom. Mentors. Coaches. Senior practitioners. People who had nothing to gain from advising me. And gave it anyway. I listened. I applied. I scaled what I learned into how I lead and serve others.</p>
 
-        <h4 style="font-family:'Playfair Display',Georgia,serif; font-size:1.3rem; font-weight:700; color:#0B1730; margin:2rem 0 0.75rem;">Your Move Starts Now</h4>
-        <p class="story-p">You cannot build a framework for giving people a fighting chance if you have never needed one yourself. This framework was not born in a seminar room. It was built from the wreckage of things that did not work and the careful study of what eventually did.</p>
-        <p class="story-p">If you're in the middle of your difficult chapter right now, the redundancy, the forced exit, the debt, the doubt, I want you to know something. The path forward isn't about waiting for things to get better. It's about making the five moves above. Imperfectly. Repeatedly. Until they compound into something no one can take from you.</p>
-        <p class="story-p"><strong>Own. Pivot. Exceed. Internalize. Scale.</strong></p>
-        <p class="story-p">That's the framework. It was forged in fire. And it worked.</p>
 
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.4); padding-left:1.25rem; font-style:italic; color:var(--text-mid); margin-top:2rem;">
-        BLAS RAMOS is the Founder of OPTIMA PRAXIS, and the architect of the five-phase method at the heart of the practice. He has led transformation engagements across industries, governments, and levels of leadership. What was meant to break him became the blueprint he now hands to others.
-        </p>
-  </div>
-  <footer class="story-article-footer">
-    <p><strong>BLAS RAMOS</strong></p>
-    <p>Catalyst | Partner | Innovator | Strategist | Speaker</p>
-    <p>Founder, OPTIMA PRAXIS</p>
-    <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-  </footer>
-</div>
+
+
+
+
 
 
 
@@ -4494,238 +3741,11 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a) {
 
 </script>
 
-<!-- ENTRY 011: THE DRIVER → THE MANAGER → THE DIRECTOR → THE FOUNDER -->
-<div class="story-overlay" id="story-the-driver" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-overlay-inner">
-    <div class="story-full story-full-text">
-      <div class="story-hero-image"><img loading="lazy" src="images/speaker/blas-ramos-speaking-with-microphone.jpg" width="900" height="1100" alt="BLAS RAMOS speaking into a microphone beside a projector in a meeting room" style="width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;"></div>
-      <div class="story-article-header">
-        <div class="story-article-cat">Entry 011 &middot; June 2026 &middot; The Falls</div>
-        <h2 class="story-article-title">THE DRIVER &rarr; THE MANAGER &rarr; THE DIRECTOR &rarr; THE FOUNDER</h2>
-        <p class="story-article-meta sub">Eight times I had to start over. Broke and rebuilding at mid-life. I didn&rsquo;t just study transformation. I survived it. Now I build it.</p>
-      </div>
-      <div class="story-article-body">
 
-        <p class="story-p">My first job was driving a taxi.</p>
 
-        <p class="story-p">Not metaphorically. I literally drove people from one place to another for money. Every peso earned by showing up, navigating the road, and getting someone safely to where they needed to go.</p>
 
-        <p class="story-p">I did not know then that I would spend the next twenty-plus years doing exactly the same thing - in conference rooms, server rooms, and boardrooms across 10+ countries.</p>
 
-        <p class="story-p">Different vehicle. Same job.</p>
 
-        <p class="story-p">Thirteen jobs in more than twenty years.</p>
-
-        <p class="story-p">Managed out six times. Retrenched twice. Eight endings I never chose. For a long time, I kept score.</p>
-
-        <p class="story-p">Every exit felt like a verdict. Every managed-out, every retrenchment, every <em>&ldquo;we&rsquo;re going in a different direction&rdquo;</em> - I carried them like stones in my chest.</p>
-
-        <p class="story-p">There were storms I walked through without an umbrella. Judgment that came before I was ever heard.</p>
-
-        <p class="story-p">I kept asking the wrong question: <em>What is wrong with me?</em></p>
-
-        <p class="story-p">The right question was: <em>What is wrong with this model?</em></p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.5); padding-left:1.25rem; font-style:italic; color:var(--text-mid);">&ldquo;I was never built to maintain the status quo. I was built to walk into broken things and fix them.&rdquo;</p>
-
-        <p class="story-p">The corporate machine does not want that. It wants operators who keep the wheels turning without asking why the wheels are going the wrong direction.</p>
-
-        <p class="story-p">I kept bringing fire into rooms that wanted ice. They kept showing me the door.</p>
-
-        <p class="story-p">The machine did not break me. It revealed me.</p>
-
-        <p class="story-p">The last door was the one I thought would stay open. I gave that company everything. I planned my retirement there. I thought - <em>this time is different. This time I found the place that will keep me.</em></p>
-
-        <p class="story-p">They didn&rsquo;t keep me.</p>
-
-        <p class="story-p">And for a while, I did not know how to stand up from that.</p>
-
-        <p class="story-p">So I built something.</p>
-
-        <p class="story-p">Not because I had a perfect plan. Not because I was confident. Not because the timing was right or the capital was in place.</p>
-
-        <p class="story-p">I built because it was the only thing that made the weight bearable.</p>
-
-        <p class="story-p">Eight platforms live. Zero outside investors. One laptop. One veranda. Many mugs of coffee.</p>
-
-        <p class="story-p">I designed a logo during that time - a B that points forward, navy to red, authority to fire. Underneath it: <em>Breaking Limits Achieves Success.</em></p>
-
-        <p class="story-p">I want to be honest about something. I did not believe it when I designed it. I made it because I needed something to hold on to while I figured out if I still believed in myself.</p>
-
-        <p class="story-p">OPTIMA PRAXIS is the practice - where I turn thirty years of survival into structured transformation for leaders and organizations.</p>
-
-        <p class="story-p">SOLOMON TEKNIKA is the delivery engine - where everything gets built with precision.</p>
-
-        <p class="story-p">TAVARA HOLDINGS is the proof.</p>
-
-        <p class="story-p">The taxi driver became the manager. The manager became the director. The director became the founder.</p>
-
-        <p class="story-p">Not a clean story. Not a straight line. Storms I walked through without an umbrella. But it is mine. Every painful exit, every gap between jobs where I wondered if the next door would open - all mine.</p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.5); padding-left:1.25rem; font-style:italic; color:var(--text-mid);">I was never the problem. I was just in the wrong vehicle.</p>
-
-        <p class="story-p"><em>Breaking Limits Achieves Success.</em> Now I know what the limits actually were.</p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.4); padding-left:1.25rem; font-style:italic; color:var(--text-mid); margin-top:2rem;">
-        This is Entry 011 of The Diary - the raw, unfiltered record of building TAVARA HOLDINGS from broke to builder. If it resonates, share it with someone who needs to hear it.
-        </p>
-
-        <p class="story-p" style="margin-top:2rem;">If you are somewhere in the middle of your own cycle - not yet at the other side - <strong>8 CYCLES</strong> was built for that moment. A self-discovery companion that meets you where you are.<br><br><a href="https://8cycles.health" target="_blank" style="color:#E52235;">Explore 8cycles.health &rarr;</a></p>
-
-      </div>
-      <footer class="story-article-footer">
-        <p><strong>BLAS RAMOS</strong></p>
-        <p>Founder, TAVARA HOLDINGS &middot; OPTIMA PRAXIS</p>
-        <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-      </footer>
-    </div>
-  </div>
-</div>
-
-<!-- ENTRY 010: IN & OUT -->
-<div class="story-overlay" id="story-which-dent-is-yours" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-overlay-inner">
-    <div class="story-full story-full-text">
-      <div class="story-hero-image" style="max-height:none;background:#0B1730;"><img loading="lazy" src="images/entry-012-taxi.jpg" width="1333" height="2000" alt="Front of an old orange taxi with a dent in its bumper" class="dent-hero"></div>
-      <div class="story-article-header">
-        <div class="story-article-cat">The Falls</div>
-        <h2 class="story-article-title">Which Dent Is Yours?</h2>
-        <div class="story-article-meta">Entry 012 &middot; BLAS RAMOS<br><em>I had great ideas. I just never said them in the room.</em></div>
-      </div>
-      <div class="story-article-body">
-<p class="story-p">I had great ideas. My bosses told me so. But only one-on-one.</p>
-<p class="story-p">In the meeting, I kept my mouth shut.</p>
-<p class="story-p">Management meetings. Client calls. I did not have the confidence to speak about our platforms, the issues we handled, what went wrong. I thought any word that came out would be questioned. I felt I needed to have every answer ready, and I didn't have them. So I said nothing.</p>
-<p class="story-p">Then came one business trip. A huge client meeting, with other directors in the room. I was made to look unprepared. I felt pushed to the ground.</p>
-<p class="story-p">I shrank in the room, so I swallowed my voice.</p>
-<p class="story-p">It cost me the confidence of senior management.</p>
-<h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#0B1730;margin:2.25rem 0 1rem;">Small Damage Adds Up</h3>
-<p class="story-p">My first job was driving a taxi. A taxi does not stop running because of one dent. It keeps going until the small damage adds up.</p>
-<p class="story-p">Leaders are the same. Most do not lose their people in one bad day. They lose them through small habits nobody names.</p>
-<p class="story-p">Mine has a name now. Swallowing My Voice.</p>
-<h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#0B1730;margin:2.25rem 0 1rem;">What I Do Now</h3>
-<p class="story-p">Admit what you know. Admit what you do not know. Out loud, in the room.</p>
-<h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;color:#0B1730;margin:2.25rem 0 1rem;">Which One Is Yours?</h3>
-<p class="story-p">That was not my only dent. I carried most of them myself. I put five of them in a quick self-check for leaders.</p>
-<p class="story-p">There are five rounds. In each one, pick the line that is most like you and the line that is least like you. No round has a perfect answer. Every line is a dent.</p>
-<p class="story-p" style="margin:1.75rem 0;"><a href="downloads/Which-Dent-Is-Yours-BLAS-RAMOS.pdf" download style="display:inline-block;padding:1rem 1.75rem;font-family:'DM Sans',sans-serif;font-weight:700;text-decoration:none;border-radius:4px;background:#C8102E;color:#fff;">Download &ldquo;Which Dent Is Yours?&rdquo;</a><br><span style="font-size:0.85rem;color:#475569;">Free PDF, 2 pages</span></p>
-<p class="story-p">You found the dent. The repair happens in the room.</p>
-<p class="story-p"><a href="/?program=The%20Dents%20of%20Leading#connect" class="art-book" style="color:#C8102E;font-weight:700;text-decoration:underline;text-underline-offset:4px;" onclick="closeStory();pick('The Dents of Leading');event.preventDefault();document.getElementById('connect').scrollIntoView();">Book The Dents of Leading &rarr;</a></p>
-<p class="story-p">I am just the vehicle. Jesus Christ is the one driving. All the glory belongs to Him.</p>
-</div>
-      <footer class="story-article-footer">
-        <p><strong>BLAS RAMOS</strong></p>
-        <p>Founder, TAVARA HOLDINGS &middot; OPTIMA PRAXIS</p>
-        <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-      </footer>
-    </div>
-  </div>
-</div>
-<div class="story-overlay" id="story-why-i-started" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-overlay-inner">
-    <div class="story-full story-full-text">
-      <div class="story-hero-image" style="max-height:none;background:#0B1730;"><img loading="lazy" src="images/entry-000-blas-ramos-desk.jpg" width="1024" height="768" alt="BLAS RAMOS's desk: laptop, monitor and microphone" style="height:auto;max-height:640px;width:auto;max-width:100%;object-fit:contain;margin:0 auto;"></div>
-      <div class="story-article-header">
-        <div class="story-article-cat">The Builds</div>
-        <h2 class="story-article-title">Why I Started This. All of It.</h2>
-        <div class="story-article-meta">Entry 000 &middot; BLAS RAMOS<br><em>Eight times I had to start over. Rebuilding at mid-life. Still building. This is where it started.</em></div>
-      </div>
-      <div class="story-article-body">
-        <p class="story-p">My first job was driving a taxi. Every peso came from showing up, reading the road, and getting someone safely to where they needed to go.</p>
-
-        <p class="story-p">I spent the next twenty-plus years doing the same job in a different vehicle. Operations. Service delivery. Transformation. Across APAC, and covering EMEA and North America when it was needed. I fixed broken things for a living.</p>
-
-        <p class="story-p">Then the endings came. Managed out six times. Retrenched twice. Eight endings I never chose.</p>
-
-        <p class="story-p">For a long time I asked the wrong question: What is wrong with me?</p>
-
-        <p class="story-p">After the last one, I felt I was losing my sanity. I needed to consult a mental health expert. On the 8th month of the year, I had to leave the company for my health and recovery. 8 months in hiatus.</p>
-
-        <p class="story-p">That is where this started. Not with a plan. With one laptop, one veranda, and a decision to build instead of wait.</p>
-
-        <p class="story-p">8 months later there are eight platforms live, built from zero, with zero outside investors.</p>
-
-        <p class="story-p">And I started speaking again, this time about what the endings taught me. I call it The Dents of Leading: the habits that quietly cost leaders their trust, their talent and their targets. I know those dents because I carried most of them myself.</p>
-
-        <p class="story-p">This diary is the record. The falls, the builds, the rises. Written as it happens.</p>
-
-        <p class="story-p">I am just the vehicle. Jesus Christ is the one driving. All the glory belongs to Him.</p>
-
-      </div>
-      <footer class="story-article-footer">
-        <p><strong>BLAS RAMOS</strong></p>
-        <p>Founder, TAVARA HOLDINGS &middot; OPTIMA PRAXIS</p>
-        <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-      </footer>
-    </div>
-  </div>
-</div>
-<div class="story-overlay" id="story-in-and-out" style="display:none!important;">
-  <nav class="story-overlay-nav">
-    <button onclick="closeStory()">&larr; Back to Home</button>
-  </nav>
-  <div class="story-overlay-inner">
-    <div class="story-full story-full-text">
-      <div class="story-hero-image"><img loading="lazy" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80" width="1200" height="801" alt="IN &amp; OUT - The last corporate chapter" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;"></div>
-      <div class="story-article-header">
-        <div class="story-article-cat">Entry 010 &middot; July 2025 &middot; The Falls</div>
-        <h2 class="story-article-title">IN &amp; OUT</h2>
-        <p class="story-article-meta sub">Twenty years. Company after company. Two to three years each. Always coming in to fix things. Always leaving when the mission was done. I never thought the last door would be different.</p>
-      </div>
-      <div class="story-article-body">
-
-        <p class="story-p">I&rsquo;ve been in the workforce for more than two decades - twenty years in the corporate world. In and out of different companies over the span of my career life. Two to three years in each organization I worked for. Always moving. Always building. Always leaving something better than I found it.</p>
-
-        <p class="story-p">Five years was the longest I stayed in one company. That was where I built most of my leadership and management skills. And it was one of the most memorable experiences of my life, for many reasons.</p>
-
-        <p class="story-p">At that time, my bosses opened up opportunities for me at a very young age - regional IT head, meetings with C-level leaders, driving ideas to completion, exploring untested IT concepts and solutions, being bold in making decisions. It felt like I was always thinking ahead of everyone in the management team. Not young in mindset - but ahead of the curve.</p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.5); padding-left:1.25rem; font-style:italic; color:var(--text-mid);">&ldquo;The responsibilities were not for someone with a faint heart. They were for someone strategically strong, results-driven, and seeing things differently.&rdquo;</p>
-
-        <p class="story-p">From that role, I moved from one company to another. The pattern was always the same: come IN, fix things, put systems in place, build the team. Then go OUT when the mission was complete. It wasn&rsquo;t restlessness. It was the nature of what I was built for.</p>
-
-        <p class="story-p">Then came the last company. My sight was different this time. I joined with the intention to stay until retirement. I thought this was the one.</p>
-
-        <p class="story-p">Then the reorg came.</p>
-
-        <p class="story-p">My role was made redundant. I was retrenched.</p>
-
-        <p class="story-p">The news still hadn&rsquo;t sunk in. I could not believe I was being let go. When I joined, I saw myself staying. Now I had to accept that my mission there had come to an end.</p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.5); padding-left:1.25rem; font-style:italic; color:var(--text-mid);">&ldquo;It&rsquo;s hard to accept the reality of letting go and moving on.&rdquo;</p>
-
-        <p class="story-p">Looking back now, I realized something. My engagement across every company - always IN and OUT. Coming IN to fix things, put order in place, build high-performing teams. Then leaving OUT when everything was already in order.</p>
-
-        <p class="story-p">Leaving a legacy behind - not because of me. But because there were people who believed in me. Who bet on me.</p>
-
-        <p class="story-p">That legacy didn&rsquo;t disappear when I was retrenched. It was already planted. In the teams I built. In the systems still running. In the decisions still holding.</p>
-
-        <p class="story-p">The retrenchment wasn&rsquo;t the end of the mission. It was the signal that this one was complete - and the next one was waiting.</p>
-
-        <p class="story-p">That&rsquo;s how TAVARA HOLDINGS began. Not from a boardroom. Not from a plan. From a reorg notice, an empty desk, and the stubborn belief that the story wasn&rsquo;t over.</p>
-
-        <p class="story-p" style="border-left:3px solid rgba(229,34,53,0.4); padding-left:1.25rem; font-style:italic; color:var(--text-mid); margin-top:2rem;">
-        This is Entry 010 of The Diary - the raw, unfiltered record of building TAVARA HOLDINGS from broke to builder. If it resonates, share it with someone who needs to hear it.
-        </p>
-
-      </div>
-      <footer class="story-article-footer">
-        <p><strong>BLAS RAMOS</strong></p>
-        <p>Founder, TAVARA HOLDINGS &middot; OPTIMA PRAXIS</p>
-        <p style="margin-top:1rem;"><a href="#connect" class="art-book" onclick="closeStory();pick('')">Book BLAS RAMOS &rarr;</a> <button onclick="closeStory()" style="color:#E52235;background:none;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.85rem;">Back to Home</button></p>
-      </footer>
-    </div>
-  </div>
-</div>
 
 <script>
 // Keyboard access and dialog roles
@@ -4733,17 +3753,6 @@ document.querySelectorAll('.story-card[onclick],.topic-card[onclick]').forEach(f
   c.setAttribute('role', 'button'); c.tabIndex = 0;
   c.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); c.click(); } });
 });
-document.querySelectorAll('.story-overlay').forEach(function(o) {
-  o.setAttribute('role', 'dialog'); o.setAttribute('aria-modal', 'true');
-  var t = o.querySelector('.story-article-title'); if (t) o.setAttribute('aria-label', t.textContent);
-  o.addEventListener('keydown', function(e) {
-    if (e.key !== 'Tab') return;
-    var f = o.querySelectorAll('button,a[href]'), a = f[0], z = f[f.length - 1];
-    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); }
-    else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); }
-  });
-});
-storyFromHash();
 if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video').forEach(function(v) { v.autoplay = false; v.pause(); v.controls = true; });
 // Below-the-fold videos: load and play only when near the screen
 else {
@@ -4756,14 +3765,6 @@ else {
     lazyVideos.forEach(function(v) { videoObs.observe(v); });
   } else lazyVideos.forEach(playVideo);
 }
-
-// Escape key closes story overlay
-document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeStory(); });
-
-// Click outside overlay content closes it
-document.querySelectorAll('.story-overlay').forEach(function(ov) {
-  ov.addEventListener('click', function(e) { if (e.target === ov) closeStory(); });
-});
 
 // Scroll to #connect if redirected
 if (window.location.search.indexOf('contact=') > -1) {

@@ -1,0 +1,22 @@
+{
+  "order": 3,
+  "slug": "letter-to-nanay",
+  "entry": "Entry 003",
+  "theme": "The Rises",
+  "date": null,
+  "title": "A Letter to Nanay: The Light That Guided Us Home",
+  "opener": "Nanay, you never saw the corner office. But you built everything in it.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/image_26.jpg",
+    "width": 480,
+    "height": 608,
+    "alt": "Nanay Loring"
+  },
+  "related": null,
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,22 @@
+{
+  "order": 5,
+  "slug": "creating-immediate-impact",
+  "entry": "Entry 005",
+  "theme": "The Builds",
+  "date": null,
+  "title": "What I Learned About Creating Immediate Impact",
+  "opener": "The fastest way to create impact in a new environment is not to arrive with answers.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80",
+    "width": 1200,
+    "height": 800,
+    "alt": "Boardroom meeting"
+  },
+  "related": "services/management-consulting",
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,22 @@
+{
+  "order": 7,
+  "slug": "3-lessons-leadership",
+  "entry": "Entry 007",
+  "theme": "The Builds",
+  "date": null,
+  "title": "3 Lessons in Leadership",
+  "opener": "Three things I wish someone had told me before I led my first team.",
+  "standfirst": [],
+  "signoff": [
+    "Catalyst | Partner | Innovator | Strategist | Speaker",
+    "Founder, OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80",
+    "width": 1200,
+    "height": 800,
+    "alt": "A team working through a leadership discussion"
+  },
+  "related": "programs/the-dents-of-leading",
+  "updated": "2026-12-22"
+}

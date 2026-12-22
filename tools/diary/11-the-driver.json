@@ -1,0 +1,23 @@
+{
+  "order": 11,
+  "slug": "the-driver",
+  "entry": "Entry 011",
+  "theme": "The Falls",
+  "date": "June 2026",
+  "title": "THE DRIVER → THE MANAGER → THE DIRECTOR → THE FOUNDER",
+  "opener": "Managed out six times. Retrenched twice. Eight endings I never chose. For a long time, I kept score.",
+  "standfirst": [
+    "Eight times I had to start over. Broke and rebuilding at mid-life. I didn&rsquo;t just study transformation. I survived it. Now I build it."
+  ],
+  "signoff": [
+    "Founder, TAVARA HOLDINGS · OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/speaker/blas-ramos-speaking-with-microphone.jpg",
+    "width": 900,
+    "height": 1100,
+    "alt": "BLAS RAMOS speaking into a microphone beside a projector in a meeting room"
+  },
+  "related": "services/leadership-mentorship",
+  "updated": "2026-12-22"
+}

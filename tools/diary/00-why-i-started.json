@@ -1,0 +1,23 @@
+{
+  "order": 0,
+  "slug": "why-i-started",
+  "entry": "Entry 000",
+  "theme": "The Builds",
+  "date": null,
+  "title": "Why I Started This. All of It.",
+  "opener": "Eight times I had to start over. Rebuilding at mid-life. Still building. This is where it started.",
+  "standfirst": [
+    "Eight times I had to start over. Rebuilding at mid-life. Still building. This is where it started."
+  ],
+  "signoff": [
+    "Founder, TAVARA HOLDINGS · OPTIMA PRAXIS"
+  ],
+  "image": {
+    "src": "/images/entry-000-blas-ramos-desk.jpg",
+    "width": 1024,
+    "height": 768,
+    "alt": "BLAS RAMOS's desk: laptop, monitor and microphone"
+  },
+  "related": null,
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,85 @@
+{
+  "order": 2,
+  "slug": "executive-coaching",
+  "name": "Executive Coaching",
+  "tagline": "Transitions, growth and complex decisions",
+  "topic": "Coaching for senior leaders",
+  "kicker": "Services",
+  "book_value": "Executive Coaching",
+  "title": "Executive Coaching in the Philippines · BLAS RAMOS",
+  "description": "Executive coaching by BLAS RAMOS for senior leaders navigating transitions, growth and complex decisions. Grounded in NLP and 20+ years of executive experience.",
+  "service_type": "Executive coaching",
+  "audience": "Senior leaders",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Executive Coaching with BLAS RAMOS is a coaching partnership for senior leaders navigating transitions, growth and complex decisions. It is grounded in NLP and 20+ years of executive experience.",
+  "facts": [
+    [
+      "For",
+      "Senior leaders"
+    ],
+    [
+      "Topics",
+      "Transitions, growth and complex decisions"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What is his coaching background?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BLAS RAMOS is an ICF Training Program Graduate, Benchmark Consulting, and an ABNLP Certified NLP Practitioner. He is a professionally trained coach and behavioral change specialist."
+        }
+      ]
+    },
+    {
+      "heading": "What executive experience does he bring?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "20+ years driving enterprise transformation across APAC and global markets, in 12 industries. He is a graduate of the ICD Professional Directors Program and the CMC Program, and the Founder & Chief Visionary Officer of TAVARA HOLDINGS."
+        }
+      ]
+    },
+    {
+      "heading": "Has he been through it himself?",
+      "blocks": [
+        {
+          "type": "quote",
+          "text": "I didn't study transformation. I survived it.",
+          "by": "BLAS RAMOS"
+        },
+        {
+          "type": "p",
+          "text": "Read his story: [I Was the Case Study Before I Became the Framework](/diary/origin-of-opxis/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who is executive coaching for?",
+      "a": "Senior leaders navigating transitions, growth and complex decisions."
+    },
+    {
+      "q": "How do I book Executive Coaching, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Start a coaching conversation",
+    "text": "Tell BLAS RAMOS what you are working through.",
+    "button": "Ask about coaching"
+  },
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,91 @@
+{
+  "order": 5,
+  "slug": "team-training-programs",
+  "name": "Team Training Programs",
+  "tagline": "Competency, capability and succession",
+  "topic": "Capability building for teams",
+  "kicker": "Services",
+  "book_value": "Team Training Programs",
+  "title": "Team Training Programs, Philippines · BLAS RAMOS",
+  "description": "Team training by BLAS RAMOS: competency frameworks, capability building and succession planning, developed for 50+ consultants across APAC, NA and EMEA.",
+  "service_type": "Corporate training",
+  "audience": "Teams and organizations",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Team Training Programs by BLAS RAMOS cover competency frameworks, capability building and succession planning, developed for 50+ consultants across APAC, NA and EMEA.",
+  "facts": [
+    [
+      "For",
+      "Teams and organizations"
+    ],
+    [
+      "Topics",
+      "Competency frameworks, capability building and succession planning"
+    ],
+    [
+      "Where",
+      "In person, virtual or hybrid"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Who has he trained?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "He has conducted corporate trainings for private companies and government institutions. Organizations he has spoken for include Sun Life Philippines, San Miguel, the Department of Science and Technology (DOST), Angkas, Aljay Agro-Industrial Solutions, iParcelPlus and Nagali Properties."
+        }
+      ]
+    },
+    {
+      "heading": "Which programs can my team take?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "[The Dents of Leading](/programs/the-dents-of-leading/)",
+            "[Breaking the Barriers](/programs/breaking-the-barriers/)",
+            "[Making Sense of the Numbers](/programs/making-sense-of-the-numbers/)",
+            "[Coach the Coach](/programs/coach-the-coach/)",
+            "[Laying the Bricks](/programs/laying-the-bricks/)",
+            "[Shifting Gears](/programs/shifting-gears/)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What session formats are available?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where does BLAS RAMOS work?",
+      "a": "He is based in the Philippines and works worldwide, in person, virtual or hybrid."
+    },
+    {
+      "q": "How do I book Team Training Programs, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Plan training for your team",
+    "text": "Send your team size, your date and the skill you want to build.",
+    "button": "Book team training"
+  },
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,109 @@
+{
+  "order": 1,
+  "slug": "transformation-workshops",
+  "name": "Transformation Workshops",
+  "tagline": "Built around your team's real situations",
+  "topic": "Leadership workshops for teams",
+  "kicker": "Services",
+  "book_value": "Transformation Workshops",
+  "title": "Transformation Workshops for Teams, Philippines · BLAS RAMOS",
+  "description": "Half-day to 2-day leadership workshops by BLAS RAMOS on The Dents of Leading, built around your team's real situations. In person, virtual or hybrid.",
+  "service_type": "Leadership workshop",
+  "audience": "Teams and leaders in government, academe and the private sector",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Transformation Workshops are half-day to 2-day workshops by BLAS RAMOS on The Dents of Leading, built around your team's real situations.",
+  "facts": [
+    [
+      "For",
+      "Teams and their leaders"
+    ],
+    [
+      "Length",
+      "Half-day, full-day or 2-day"
+    ],
+    [
+      "Where",
+      "In person, virtual or hybrid"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What is the workshop about?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Dents of Leading: Broken Parts of a Leader. Leadership dents cost talent and results. The workshop swaps costly, ineffective habits for ones that win back trust, talent and targets."
+        },
+        {
+          "type": "p",
+          "text": "[See The Dents of Leading](/programs/the-dents-of-leading/)"
+        }
+      ]
+    },
+    {
+      "heading": "How long is a workshop?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Format",
+            "Length"
+          ],
+          "rows": [
+            [
+              "Half-day",
+              "4 hours"
+            ],
+            [
+              "Full-day",
+              "8 hours"
+            ],
+            [
+              "2-day",
+              "16 hours"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Every session is built for the audience in a free pre-event call."
+        }
+      ]
+    },
+    {
+      "heading": "Has BLAS RAMOS run a 2-day workshop before?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yes. Breaking the Barriers was a 2-day program for a logistics group in Quezon City. [Read the Diary entry](/diary/breaking-the-barriers/)."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can the workshop be held at our office?",
+      "a": "Yes. Workshops are available in person, virtual or hybrid."
+    },
+    {
+      "q": "How do I book Transformation Workshops, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Plan a workshop for your team",
+    "text": "Send your date, team size and what your team is facing.",
+    "button": "Book a workshop"
+  },
+  "updated": "2026-12-22"
+}

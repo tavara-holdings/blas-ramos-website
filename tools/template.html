@@ -6,7 +6,7 @@
   <title>$title</title>
   <meta name="description" content="$description">
   <link rel="canonical" href="$url">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="$og_type">
   <meta property="og:site_name" content="BLAS RAMOS">
   <meta property="og:title" content="$title">
   <meta property="og:description" content="$description">
@@ -23,7 +23,7 @@ $jsonld
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap">
-  <link rel="stylesheet" href="/programs/programs.css">
+  <link rel="stylesheet" href="/programs/programs.css">$extra_css
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -44,7 +44,7 @@ $jsonld
     <a href="/#topics">Services</a>
     <a href="/#about">About</a>
     <a href="/#track">Experience</a>
-    <a href="/#stories">The Diary</a>
+    <a href="/diary/">The Diary</a>
     <a href="/#faq">FAQ</a>
     <a href="/#platforms">Platforms</a>
     <a href="$book" class="nav-book">Book</a>
@@ -55,7 +55,7 @@ $jsonld
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-text">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/#speaking">Speaking</a> <span aria-hidden="true">/</span> <span aria-current="page">$name</span></nav>
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="$parent_url">$parent</a> <span aria-hidden="true">/</span> <span aria-current="page">$name</span></nav>
         <p class="tag">$kicker</p>
         <h1>$name<span class="visually-hidden">: </span><span class="h1-topic">$topic</span></h1>
         <p class="tagline">$tagline</p>
@@ -63,7 +63,7 @@ $jsonld
         <dl class="facts">
 $facts
         </dl>
-        <p class="actions"><a class="btn" href="$book">Book $name</a> <a class="text-link" href="/downloads/BLAS-RAMOS-Speaker-Profile.pdf">Speaker Profile (PDF)</a></p>
+        <p class="actions"><a class="btn" href="$book">$cta_button</a> <a class="text-link" href="/downloads/BLAS-RAMOS-Speaker-Profile.pdf">Speaker Profile (PDF)</a></p>
       </div>
       <figure class="hero-photo">
         <img src="/images/speaker/blas-ramos-leadership-speaker.jpg" alt="Portrait of BLAS RAMOS, leadership speaker, in a dark jacket and glasses" width="800" height="1077">
@@ -94,19 +94,19 @@ $faq
 
   <section class="band closing">
     <div class="wrap">
-      <h2>Book $name</h2>
-      <p>Send your event date, audience size and format.</p>
-      <p class="actions"><a class="btn btn-light" href="$book">Book $name</a> <a class="text-link" href="/">Back to home</a></p>
+      <h2>$cta_heading</h2>
+      <p>$cta_text</p>
+      <p class="actions"><a class="btn btn-light" href="$book">$cta_button</a> <a class="text-link" href="/">Back to home</a></p>
     </div>
   </section>
 
   <section class="band others">
     <div class="wrap">
-      <h2>Other programs</h2>
+      <h2>$others_heading</h2>
       <ul class="other-list">
 $others
       </ul>
-      <p><a class="text-link" href="/#speaking">See all six programs</a></p>
+      <p><a class="text-link" href="$parent_url">$see_all</a></p>
     </div>
   </section>
 </main>
@@ -126,7 +126,7 @@ $others
       <a href="/#speaking">Speaking</a>
       <a href="/#topics">Services</a>
       <a href="/#about">About</a>
-      <a href="/#stories">The Diary</a>
+      <a href="/diary/">The Diary</a>
       <a href="/#faq">FAQ</a>
       <a href="$book">Book</a>
     </div>

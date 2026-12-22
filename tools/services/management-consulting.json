@@ -1,0 +1,93 @@
+{
+  "order": 4,
+  "slug": "management-consulting",
+  "name": "Management Consulting",
+  "tagline": "From 75% to 95% SLA",
+  "topic": "Strategy, operations and organizational transformation",
+  "kicker": "Services",
+  "book_value": "Management Consulting",
+  "title": "Management Consulting in the Philippines · BLAS RAMOS",
+  "description": "Management consulting by BLAS RAMOS: strategy, operations and organizational transformation. CMC program graduate. Raised SLA compliance from 75% to 95%.",
+  "service_type": "Management consulting",
+  "audience": "Organizations",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Management Consulting with BLAS RAMOS covers strategy, operations and organizational transformation. He is a graduate of the CMC Program and has raised SLA compliance from 75% to 95%.",
+  "facts": [
+    [
+      "For",
+      "Organizations"
+    ],
+    [
+      "Topics",
+      "Strategy, operations and organizational transformation"
+    ],
+    [
+      "Practice",
+      "OPTIMA PRAXIS"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What results has he delivered?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "SLA compliance raised from 75% to 95%",
+            "Sustained cost optimization of 25-30%",
+            "US$1.0M+ in annual savings from consolidating global service delivery into a Philippines hub",
+            "Operations scaled from 8 to 25 in under two years"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Read how one of these happened: [From 75% to 95% SLA](/diary/75-to-95-sla/)."
+        }
+      ]
+    },
+    {
+      "heading": "Which industries does he know?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Financial Technology, IT Consulting & Outsourcing, Telecommunications, Retail & Consumer Goods, Enterprise Technology Services, Unified Communications, Business Process Outsourcing, Global Delivery Center, Automotive, FMCG, Mining & Resources, and Pharmaceuticals."
+        }
+      ]
+    },
+    {
+      "heading": "What are his qualifications?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "He is a graduate of the ICD Professional Directors Program and the CMC Program, and is ITIL certified. He founded OPTIMA PRAXIS, a TAVARA HOLDINGS consulting practice."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where does BLAS RAMOS work?",
+      "a": "He is based in the Philippines and works worldwide, in person, virtual or hybrid."
+    },
+    {
+      "q": "How do I book Management Consulting, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with what you need. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Talk about your organization",
+    "text": "Send the problem you want solved and what it is costing you.",
+    "button": "Ask about consulting"
+  },
+  "updated": "2026-12-22"
+}
