@@ -1,0 +1,58 @@
+{
+  "order": 2,
+  "slug": "breaking-the-barriers",
+  "name": "Breaking the Barriers",
+  "tagline": "For teams ready to move past what has been holding them back",
+  "topic": "A 2-day team program on silos and limiting mindsets",
+  "kicker": "2-Day Program",
+  "book_value": "Breaking the Barriers",
+  "title": "Breaking the Barriers: 2-Day Team Program · BLAS RAMOS",
+  "description": "A 2-day team program by BLAS RAMOS on silos and limiting team mindsets, to rebuild momentum, morale and motivation across functions.",
+  "service_type": "Team training program",
+  "audience": "Teams ready to move past what has been holding them back",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Breaking the Barriers is a 2-day program by BLAS RAMOS on silos and limiting team mindsets. It is for teams ready to move past what has been holding them back.",
+  "facts": [
+    ["Length", "2 days (16 hours)"],
+    ["Topics", "Leadership and team dynamics"],
+    ["Fees", "On request"]
+  ],
+  "sections": [
+    {
+      "heading": "What problem does it work on?",
+      "blocks": [
+        {"type": "p", "text": "Silos slow delivery. Break through limiting team mindsets to rebuild momentum, morale and motivation across functions."}
+      ]
+    },
+    {
+      "heading": "What are the barriers?",
+      "blocks": [
+        {"type": "p", "text": "BLAS RAMOS wrote about three of them after a two-day speaking and management consulting engagement with logistics professionals."},
+        {"type": "cards", "numbered": true, "items": [
+          ["From fixed to open", "The first barrier is always the hardest to name because it lives inside us. A mindset closed to possibility cannot see a path forward, but one willing to question, receive feedback, and adapt finds routes where others see only walls."],
+          ["From lone to linked", "The biggest barriers fall when people stop solving in isolation. Your colleague's problem is your bottleneck. Connect, align, and move together."],
+          ["From waiting to acting", "Permission is overrated. If you know the right thing to do, the only remaining question is when. The answer is now."]
+        ]},
+        {"type": "p", "text": "[Read the full Diary entry, Breaking the Barriers](/#diary-breaking-the-barriers)"}
+      ]
+    },
+    {
+      "heading": "What did he ask the logistics team?",
+      "blocks": [
+        {"type": "quote", "text": "What is the one thing you know you should do differently, but haven't?", "by": "BLAS RAMOS"},
+        {"type": "p", "text": "In his words: “The barrier was not knowledge. It was the permission to act on it.”"}
+      ]
+    }
+  ],
+  "faq": [
+    {"q": "How long is Breaking the Barriers?", "a": "It is a 2-day program (16 hours)."},
+    {"q": "Who is Breaking the Barriers for?", "a": "Teams ready to move past what has been holding them back."},
+    {"q": "How do I book Breaking the Barriers, and what does it cost?", "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."}
+  ]
+}

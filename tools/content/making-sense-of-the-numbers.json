@@ -1,0 +1,55 @@
+{
+  "order": 3,
+  "slug": "making-sense-of-the-numbers",
+  "name": "Making Sense of the Numbers",
+  "tagline": "How Data Literacy Drives Better Decisions at Every Level",
+  "topic": "Data literacy for non-technical leaders",
+  "kicker": "Data Literacy Program",
+  "book_value": "Making Sense of the Numbers",
+  "title": "Making Sense of the Numbers: Data Literacy · BLAS RAMOS",
+  "description": "A data literacy program by BLAS RAMOS that teaches non-technical leaders to read the numbers with clarity, confidence and credibility.",
+  "service_type": "Data literacy training",
+  "audience": "Non-technical leaders",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Making Sense of the Numbers is a data literacy program by BLAS RAMOS. It is for non-technical leaders, and teaches them to read the numbers with clarity, confidence and credibility.",
+  "facts": [
+    ["For", "Non-technical leaders"],
+    ["Topics", "Data literacy and decision-making"],
+    ["Fees", "On request"]
+  ],
+  "sections": [
+    {
+      "heading": "What problem does it work on?",
+      "blocks": [
+        {"type": "p", "text": "Gut-feel decisions are expensive. The program is about how data literacy drives better decisions at every level."}
+      ]
+    },
+    {
+      "heading": "What did a participant say?",
+      "blocks": [
+        {"type": "testimonial",
+         "text": "Thank you also sir for all the learnings.",
+         "text_tl": "Ginagamit na namin yung napagaralan ngayon sa presentation ng aming sales team.",
+         "english": "(English: “Thank you, sir, for all the learnings. We now use what we learned in our sales team’s presentations.”)",
+         "by": "Jerdeliza",
+         "role": "Participant - Making Sense of the Numbers • Aljay Agro-Industrial Solutions"}
+      ]
+    },
+    {
+      "heading": "What session formats does BLAS RAMOS offer?",
+      "blocks": [
+        {"type": "p", "text": "Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call."}
+      ]
+    }
+  ],
+  "faq": [
+    {"q": "Do participants need a technical background?", "a": "No. Making Sense of the Numbers is for non-technical leaders."},
+    {"q": "How do I book Making Sense of the Numbers, and what does it cost?", "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."}
+  ]
+}
