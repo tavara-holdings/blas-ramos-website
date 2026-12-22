@@ -1,0 +1,83 @@
+{
+  "order": 1,
+  "slug": "the-dents-of-leading",
+  "name": "The Dents of Leading",
+  "tagline": "Broken Parts of a Leader",
+  "topic": "A leadership keynote and workshop on trust, talent and targets",
+  "kicker": "Signature Speaking Program",
+  "book_value": "The Dents of Leading",
+  "title": "The Dents of Leading: Leadership Keynote · BLAS RAMOS",
+  "description": "A leadership program by BLAS RAMOS on the small habits that quietly cost a leader trust, talent and targets. Keynote, half-day, full-day or 2-day.",
+  "service_type": "Leadership keynote and workshop",
+  "audience": "Leaders and managers who carry a team, and the HR and L&D teams who develop them",
+  "share_image": {
+    "path": "/images/speaker/og-blas-ramos-leadership-speaker.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "BLAS RAMOS, Leadership Speaker, The Dents of Leading",
+    "card": "summary_large_image"
+  },
+  "answer": "The Dents of Leading: Broken Parts of a Leader is a leadership program by BLAS RAMOS about the small habits that quietly cost a leader trust, talent and targets, and what to put in their place. It is for leaders and managers who carry a team, and the HR and L&D teams who develop them.",
+  "facts": [
+    ["Formats", "Keynote, half-day, full-day or 2-day"],
+    ["Delivery", "In person, virtual or hybrid"],
+    ["Fees", "On request"]
+  ],
+  "sections": [
+    {
+      "heading": "What is a dent in leading?",
+      "blocks": [
+        {"type": "p", "text": "A taxi does not stop running because of one dent. It keeps going until the small damage adds up. Leaders are the same. Most do not lose their people in one bad day; they lose them through small habits nobody names."},
+        {"type": "p", "text": "This program walks leaders through the broken parts of a leader: the habits that quietly cost trust, talent and targets, and what to put in their place."}
+      ]
+    },
+    {
+      "heading": "What is the program meant to win back?",
+      "blocks": [
+        {"type": "quote", "text": "I speak about The Dents of Leading to replace costly, ineffective leadership habits to win back trust, talent and targets.", "by": "BLAS RAMOS"},
+        {"type": "cards", "items": [
+          ["Trust", "Teams have their say"],
+          ["Talent", "Teams stay"],
+          ["Targets", "Teams lead the way"]
+        ]}
+      ]
+    },
+    {
+      "heading": "What do leaders take away?",
+      "blocks": [
+        {"type": "list", "items": [
+          "A clear read of their own dents, in plain words",
+          "The habits to replace, and what replaces them",
+          "A way to rebuild trust with the team they already have"
+        ]}
+      ]
+    },
+    {
+      "heading": "Which events does it fit?",
+      "blocks": [
+        {"type": "list", "items": [
+          "Leadership summits and management offsites",
+          "HR and L&D leadership programs",
+          "Paid public leadership events"
+        ]}
+      ]
+    },
+    {
+      "heading": "What formats and lengths are available?",
+      "blocks": [
+        {"type": "table", "head": ["Format", "Duration", "Best for"], "rows": [
+          ["Keynote", "Set with the organizer", "Conferences, summits, kick-offs"],
+          ["Half-day workshop", "4 hours", "Management teams"],
+          ["Full-day workshop", "8 hours", "Leadership cohorts"],
+          ["2-day immersion", "16 hours", "Leadership programs and offsites"]
+        ]},
+        {"type": "p", "text": "Every session is built for your audience in a free pre-event call."}
+      ]
+    }
+  ],
+  "faq": [
+    {"q": "Who is The Dents of Leading for?", "a": "Leaders and managers who carry a team, and the HR and L&D teams who develop them."},
+    {"q": "Can The Dents of Leading run online?", "a": "Yes. It is available in person, virtual or hybrid."},
+    {"q": "How do I book The Dents of Leading, and what does it cost?", "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."}
+  ]
+}
