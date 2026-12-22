@@ -1,0 +1,74 @@
+{
+  "order": 6,
+  "slug": "laying-the-bricks",
+  "name": "Laying the Bricks",
+  "tagline": "From Doing the Job to Building What Lasts",
+  "topic": "A program on alignment, ownership and culture",
+  "kicker": "Innovation • Corporate Culture",
+  "book_value": "Laying the Bricks",
+  "title": "Laying the Bricks: Team Alignment Program · BLAS RAMOS",
+  "description": "A program by BLAS RAMOS for companies whose people work hard but are not aligned. Turn misaligned effort into alignment, accountability and ambition.",
+  "service_type": "Team alignment and culture training",
+  "audience": "Companies whose people work hard but are not aligned",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Laying the Bricks is a program by BLAS RAMOS for companies whose people work hard but are not aligned. It turns misaligned effort into alignment, accountability and ambition.",
+  "facts": [
+    [
+      "For",
+      "Companies whose people work hard but are not aligned"
+    ],
+    [
+      "Topics",
+      "Innovation, ownership and culture"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What problem does it work on?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Busy is not built. Lay each brick on purpose, turning misaligned effort into alignment, accountability and ambition."
+        }
+      ]
+    },
+    {
+      "heading": "Why is it called Laying the Bricks?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "It is built on the story of the three bricklayers. Asked what they were doing, the first said he was laying bricks. The second said he was building a wall. The third said he was building a cathedral. Same work, same bricks. Only one could see what they were building."
+        }
+      ]
+    },
+    {
+      "heading": "What session formats does BLAS RAMOS offer?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which teams is Laying the Bricks for?",
+      "a": "Teams that work hard but are not aligned, and companies working on innovation, ownership and culture."
+    },
+    {
+      "q": "How do I book Laying the Bricks, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."
+    }
+  ]
+}

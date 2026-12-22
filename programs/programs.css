@@ -67,6 +67,8 @@ h1{font-size:clamp(2.5rem,6vw,4.25rem);font-weight:700;line-height:1.08;margin-b
 .wide-photo img{width:100%;height:auto;max-height:520px;object-fit:cover;border-radius:16px;display:block}
 .wide-photo figcaption{font-size:.85rem;color:var(--mid);margin-top:.6rem}
 
+.band p+.quote{margin-top:1.5rem}
+
 /* sections */
 .band{padding:3.25rem 1.25rem;border-top:1px solid var(--line)}
 .band:nth-of-type(even){background:#fff}

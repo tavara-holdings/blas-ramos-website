@@ -1,0 +1,74 @@
+{
+  "order": 5,
+  "slug": "coach-the-coach",
+  "name": "Coach the Coach",
+  "tagline": "For leaders whose job is to grow other leaders",
+  "topic": "A coaching program for managers and leaders",
+  "kicker": "Coaching Mastery",
+  "book_value": "Coach the Coach",
+  "title": "Coach the Coach: Coaching Program for Managers · BLAS RAMOS",
+  "description": "A coaching program by BLAS RAMOS for leaders whose job is to grow other leaders. Coach managers to coach, growing people, potential and performance.",
+  "service_type": "Coaching skills training",
+  "audience": "Leaders whose job is to grow other leaders",
+  "share_image": {
+    "path": "/images/speaker/blas-ramos-leadership-speaker.jpg",
+    "width": 800,
+    "height": 1077,
+    "alt": "Portrait of BLAS RAMOS, professional speaker",
+    "card": "summary"
+  },
+  "answer": "Coach the Coach is a coaching program by BLAS RAMOS for leaders whose job is to grow other leaders. It coaches managers to coach, growing people, potential and performance across the organization.",
+  "facts": [
+    [
+      "For",
+      "Leaders whose job is to grow other leaders"
+    ],
+    [
+      "Topics",
+      "Coaching and people development"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What problem does it work on?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Rescuing managers become bottlenecks. Coach them to coach, growing people, potential and performance across the organization."
+        }
+      ]
+    },
+    {
+      "heading": "What is his coaching background?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "BLAS RAMOS is an ICF Training Program Graduate, Benchmark Consulting, and an ABNLP Certified NLP Practitioner. He has developed competency frameworks, capability building and succession planning for 50+ consultants across APAC, NA and EMEA."
+        }
+      ]
+    },
+    {
+      "heading": "What session formats does BLAS RAMOS offer?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who should attend Coach the Coach?",
+      "a": "Leaders and managers whose job is to grow other leaders."
+    },
+    {
+      "q": "How do I book Coach the Coach, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."
+    }
+  ]
+}
