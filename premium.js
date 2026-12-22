@@ -19,3 +19,8 @@
     [].forEach.call(pk.children, function (i, n) { if (n === +r.dataset.i && !i.src) i.src = i.dataset.src; i.classList.toggle('on', n === +r.dataset.i); }); });
   ix.addEventListener('mouseleave', function () { pk.classList.remove('on'); live = false; });
 })();
+
+/* phone booking form: the optional event details open on tap */
+(function(){var o=document.querySelectorAll('#connect .opt');if(!o.length||!matchMedia('(max-width:640px)').matches)return;
+var f=o[0].closest('form'),b=document.createElement('button'),svc=document.getElementById('contact_service').closest('.bf');b.type='button';b.className='opt-btn';b.textContent='Add event details (optional)';b.setAttribute('aria-expanded','false');
+f.classList.add('folded');svc.parentNode.insertBefore(b,svc.nextSibling);b.addEventListener('click',function(){f.classList.remove('folded');b.remove();o[0].querySelector('input').focus();});})();

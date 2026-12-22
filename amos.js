@@ -110,6 +110,7 @@
   function me(t) { log.appendChild(el('div', { className: 'amos-m amos-u' }, [t])); }
   function find(q) {
     if (/suicid|kill myself|end my life|hurt myself|want to die|magpakamatay|ayoko na mabuhay/i.test(q)) return 'crisis';
+    if (/\b(who|what) are you\b|\bare you (an? )?(ai|bot|robot|human|person|real)\b/i.test(q)) return 'me';
     var w = q.toLowerCase().replace(/[^a-z0-9\u00f1 ]/g, ' ').split(/\s+/), best = null, top = 0;
     // general words count less, so "how much is the leadership talk" reaches fees
     var weak = /^(who|you|your|about|talk|blas|ramos|day|change|team|teams|leader|leadership|company|ai|speaker|experience|name|read|full|half|training|philippines|job|person|real)$/;
