@@ -3780,5 +3780,6 @@ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':
 .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;f.reset();m.style.color='#7CE3A0';m.textContent='Thank you. Your sign-up was received.';})
 .catch(function(){m.style.color='#FF6B7A';m.textContent='Could not sign you up. Please email blas@optimapraxis.com.';})
 .finally(function(){b.disabled=false;});return false;}
-</script></body>
+</script><script src="/amos.js" defer></script>
+</body>
 </html>
