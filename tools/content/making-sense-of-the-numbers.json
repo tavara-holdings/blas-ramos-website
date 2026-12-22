@@ -27,6 +27,7 @@
     {
       "heading": "What problem does it work on?",
       "blocks": [
+        {"type": "photo", "src": "/images/speaker/blas-ramos-speaking-training-session.webp", "width": 900, "height": 743, "alt": "BLAS RAMOS speaking into a microphone to a seated group at Aljay Agro-Industrial Solutions", "caption": "BLAS RAMOS at Aljay Agro-Industrial Solutions"},
         {"type": "p", "text": "Gut-feel decisions are expensive. The program is about how data literacy drives better decisions at every level."}
       ]
     },

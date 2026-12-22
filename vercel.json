@@ -2,14 +2,14 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.blasramos.com"
         }
       ],
-      "destination": "https://blasramos.com/:path*",
+      "destination": "https://blasramos.com/$1",
       "permanent": true
     },
     {

@@ -27,6 +27,7 @@
     {
       "heading": "What problem does it work on?",
       "blocks": [
+        {"type": "photo", "src": "/images/image_27.jpg", "width": 1400, "height": 381, "alt": "BLAS RAMOS and a group of participants holding a Breaking the Barriers poster", "caption": "Breaking the Barriers, group photo with participants"},
         {"type": "p", "text": "Silos slow delivery. Break through limiting team mindsets to rebuild momentum, morale and motivation across functions."}
       ]
     },

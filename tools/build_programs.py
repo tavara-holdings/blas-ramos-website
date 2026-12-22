@@ -58,6 +58,10 @@ def block(b, page):
     kind = b["type"]
     if kind == "p":
         return "      <p>%s</p>" % rich(b["text"], page)
+    if kind == "photo":
+        return ('      <figure class="wide-photo"><img loading="lazy" src="%s" alt="%s" width="%d" height="%d">'
+                "<figcaption>%s</figcaption></figure>"
+                % (escape(b["src"]), escape(b["alt"]), b["width"], b["height"], rich(b["caption"], page)))
     if kind == "list":
         items = "\n".join("        <li>%s</li>" % rich(i, page) for i in b["items"])
         return '      <ul class="ticks">\n%s\n      </ul>' % items
