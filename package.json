@@ -1,0 +1,1 @@
+{"name":"blasramos-com","private":true,"type":"module","engines":{"node":"22.x"},"dependencies":{"@anthropic-ai/sdk":"1.24.0"}}
