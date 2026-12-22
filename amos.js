@@ -14,16 +14,19 @@
     coach: { t: 'Managers do everything themselves', k: 'coach coaches manager managers bottleneck delegate delegation', a: 'Coach the Coach. It coaches managers to coach, growing people, potential and performance.', l: [['See the program', '/programs/coach-the-coach/'], book('Coach the Coach')], n: ['fees', 'programs'] },
     gears: { t: 'Careers are stuck', k: 'career careers shift shifting gear gears stuck second drive change job', a: 'Shifting Gears: Starting Your Second Drive. It is for professionals facing a career change or a career shift.', l: [['See the program', '/programs/shifting-gears/'], book('Shifting Gears')], n: ['fees', 'programs'] },
     bricks: { t: 'People work hard but are not aligned', k: 'brick bricks laying align aligned alignment accountability ownership culture misaligned', a: 'Laying the Bricks: From Doing the Job to Building What Lasts. It turns misaligned effort into alignment, accountability and ambition.', l: [['See the program', '/programs/laying-the-bricks/'], book('Laying the Bricks')], n: ['fees', 'programs'] },
-    book: { t: 'Book BLAS RAMOS', k: 'book booking hire invite availability available schedule date dates reserve engage', a: 'Send your event date, audience size and format. BLAS RAMOS replies to your email himself. I cannot confirm dates.', l: [BOOK, ['Email ' + MAIL, 'mailto:' + MAIL]], n: ['fees', 'formats'] },
+    book: { t: 'Book BLAS RAMOS', k: 'book booking hire invite availability available schedule date dates reserve engage', a: 'Tell us your date, place, audience and format. BLAS RAMOS will reply to your email. I cannot confirm dates.', l: [BOOK, ['Email ' + MAIL, 'mailto:' + MAIL]], n: ['fees', 'formats'] },
     fees: { t: 'Fees', k: 'fee fees price prices pricing cost costs rate rates much budget quote quotation magkano', a: 'Fees are on request. Send your date, audience size and format, and BLAS RAMOS will reply.', l: [BOOK], n: ['formats', 'programs'] },
     formats: { t: 'Formats and lengths', k: 'format formats length long hours duration virtual online hybrid person half full day days zoom', a: 'Keynote, half-day (4 hours), full-day (8 hours) and 2-day (16 hours), available in person, virtual or hybrid. Every session is built for the audience in a free pre-event call.', l: [BOOK], n: ['fees', 'where'] },
     where: { t: 'Where he speaks', k: 'where speak speaks singapore asia location based travel country countries abroad overseas international manila philippines province', a: 'He is based in the Philippines and speaks worldwide, in person, virtual or hybrid.', l: [BOOK], n: ['audiences', 'fees'] },
     audiences: { t: 'Who he speaks to', k: 'audience audiences industry industries government academe school university private sector client clients companies spoken', a: 'Government, academe and private sector audiences. He has spoken to thousands of professionals, for organizations including Sun Life Philippines, San Miguel, DOST and Angkas.', l: [PDF], n: ['who', 'programs'] },
-    who: { t: 'About BLAS RAMOS', k: 'who blas ramos about background bio biography experience credentials credential certification founder profile speaker', a: 'BLAS RAMOS is a Philippines-based professional speaker, innovator and transformation partner with 20+ years of global experience across 12 industries, and founder of 8 live platforms.', l: [PDF, ['Read his Diary', '/diary/']], n: ['programs', 'services', 'audiences'] },
-    services: { t: 'Coaching and consulting', k: 'service services coaching mentorship mentor mentoring consulting consultant consultancy advisory executive writing', a: 'Besides speaking, he offers executive coaching, leadership mentorship, management consulting and team training.', l: [['Executive Coaching', '/services/executive-coaching/'], ['Leadership Mentorship', '/services/leadership-mentorship/'], ['Management Consulting', '/services/management-consulting/'], ['Team Training', '/services/team-training-programs/']], n: ['book'] },
+    who: { t: 'About BLAS RAMOS', k: 'who blas ramos about bio biography experience credentials credential certification founder profile speaker', a: 'BLAS RAMOS is a Philippines-based professional speaker, innovator and transformation partner with 20+ years of global experience across 12 industries, and founder of 8 live platforms.', l: [PDF, ['Read his Diary', '/diary/']], n: ['programs', 'services', 'audiences'] },
+    services: { t: 'Coaching and consulting', k: 'service services coaching mentorship mentor mentoring consulting consultant consultancy advisory executive writing', a: 'Besides speaking, he offers transformation workshops, executive coaching, leadership mentorship, management consulting, team training programs and thought leadership.', l: [['Transformation Workshops', '/services/transformation-workshops/'], ['Executive Coaching', '/services/executive-coaching/'], ['Leadership Mentorship', '/services/leadership-mentorship/'], ['Management Consulting', '/services/management-consulting/'], ['Team Training Programs', '/services/team-training-programs/'], ['Thought Leadership', '/services/thought-leadership/']], n: ['book'] },
+    record: { t: 'His track record', k: 'recruiter recruiting recruit role position resume cv background linkedin track record', a: '20+ years driving enterprise transformation across APAC and global markets, in 12 industries. He raised SLA compliance from 75% to 95%. He is a graduate of the ICD Professional Directors Program and the CMC Program.', l: [['See his experience', '/#track'], PDF, ['LinkedIn', 'https://www.linkedin.com/in/johnblasramos/']], n: ['who', 'audiences'] },
+    restart: { k: 'lost laid layoff retrenched fired natanggal nawalan', a: 'I am sorry. That is hard. BLAS RAMOS writes: "Eight times I had to start over." And if you are facing your own restart, you do not have to face it alone.', l: [['Why I Started This', '/diary/why-i-started/'], ['IN & OUT', '/diary/in-and-out/']] },
+    crisis: { k: '', a: 'I am an AI and not able to give the help you deserve right now. Please contact local emergency services or someone you trust now.' },
     platforms: { t: 'His 8 platforms', k: 'platform platforms venture ventures tavara optima praxis solomon teknika startup app apps company', a: '8 live platforms in 8 months, with zero outside investors. He founded TAVARA HOLDINGS, OPTIMA PRAXIS and SOLOMON TEKNIKA.', l: [['See the platforms', '/#platforms']], n: ['who'] },
     diary: { t: 'The Diary', k: 'diary story stories blog article articles read journey', a: 'The Diary holds his own stories of falling, starting over and building.', l: [['Open the Diary', '/diary/'], ['Which dent is yours?', '/diary/which-dent-is-yours/']], n: ['who', 'programs'] },
-    me: { t: 'Who is AMOS?', k: 'amos you your robot bot human real ai assistant name privacy', a: 'I am AMOS, the AI Chief of Staff to BLAS RAMOS. I am not a person. I answer from what is on this website, and BLAS RAMOS replies to booking requests himself.', n: ['programs', 'book'] },
+    me: { t: 'Who is AMOS?', k: 'amos you your robot bot human real ai assistant name privacy', a: 'I am AMOS, the AI Chief of Staff to BLAS RAMOS. I am not a person. I answer from what is on this website, and BLAS RAMOS will reply to your email.', n: ['programs', 'book'] },
     hello: { k: 'hi hello hey kumusta kamusta morning afternoon evening', a: 'Hello. How can I help you today?', n: ['programs', 'book', 'who', 'services'] },
     thanks: { k: 'thanks thank salamat', a: 'You are welcome. Anything else?', n: ['programs', 'book'] }
   };
@@ -65,7 +68,7 @@
   function say(a, extra) {
     var m = el('div', { className: 'amos-m' }, [a]);
     if (extra && extra.l) m.appendChild(el('div', { className: 'amos-l' }, extra.l.map(function (x) {
-      var o = { href: x[1] }; if (/\.pdf$/.test(x[1])) { o.target = '_blank'; o.rel = 'noopener'; }
+      var o = { href: x[1] }; if (/\.pdf$|^https:/.test(x[1])) { o.target = '_blank'; o.rel = 'noopener'; }
       var k = el('a', o, [x[0]]); k.addEventListener('click', function () { if (x[1].charAt(0) !== 'm' && !o.target) set(false); }); return k;
     })));
     log.appendChild(m);
@@ -104,10 +107,11 @@
   }
   function me(t) { log.appendChild(el('div', { className: 'amos-m amos-u' }, [t])); }
   function find(q) {
+    if (/suicid|kill myself|end my life|hurt myself|want to die|magpakamatay|ayoko na mabuhay/i.test(q)) return 'crisis';
     var w = q.toLowerCase().replace(/[^a-z0-9\u00f1 ]/g, ' ').split(/\s+/), best = null, top = 0;
     // general words count less, so "how much is the leadership talk" reaches fees
     var weak = /^(who|you|your|about|talk|blas|ramos|day|change|team|teams|leader|leadership|company|ai|speaker|experience|name|read|full|half|training|philippines|job|person|real)$/;
-    var strong = /^(fee|fees|price|prices|pricing|cost|costs|rate|rates|much|magkano|long|hours|budget|quote|book|booking|hire|invite|amos|robot|bot|human)$/;
+    var strong = /^(fee|fees|price|prices|pricing|cost|costs|rate|rates|much|magkano|long|hours|budget|quote|book|booking|hire|invite|amos|robot|bot|human|lost|laid|layoff|retrenched|fired|natanggal|nawalan|recruiter)$/;
     for (var id in A) { var s = 0, k = ' ' + A[id].k + ' '; w.forEach(function (x) { if (x && k.indexOf(' ' + x + ' ') > -1) s += strong.test(x) ? 4 : weak.test(x) ? 1 : 2; }); if (s > top) { top = s; best = id; } }
     return best;
   }
@@ -115,7 +119,7 @@
   function check() {
     if (checked) return; checked = true;
     fetch('/api/amos/').then(function (r) { return r.ok ? r.json() : {}; }).then(function (x) {
-      if (!x.live) return; live = true; inp.placeholder = 'Tell me what you need'; rich(note, 'AMOS is an AI and can make mistakes. Please do not share private details. [Privacy](/privacy/)');
+      if (!x.live) return; live = true; inp.placeholder = 'Tell me what you need'; rich(note, 'AMOS is an AI and can make mistakes. Your messages go to our AI provider. Please do not share private details. [Privacy](/privacy/)');
     }).catch(function () {});
   }
   function set(on) {
