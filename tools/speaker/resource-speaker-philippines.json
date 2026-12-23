@@ -1,0 +1,158 @@
+{
+  "order": 3,
+  "slug": "resource-speaker-philippines",
+  "share_image": {
+    "path": "/images/speaker/og-blas-ramos-leadership-speaker.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "BLAS RAMOS, Leadership Speaker, The Dents of Leading",
+    "card": "summary_large_image"
+  },
+  "updated": "2026-12-24",
+  "kicker": "Speaker",
+  "name": "Resource Speaker in the Philippines",
+  "tagline": "BLAS RAMOS",
+  "topic": "For schools, government and companies",
+  "book_value": "Not sure yet",
+  "title": "Resource Speaker Philippines · BLAS RAMOS",
+  "description": "Invite BLAS RAMOS as resource speaker for your school, government office or company. Leadership, career change, data literacy, coaching and teamwork.",
+  "service_type": "Resource speaking and training facilitation",
+  "audience": "Schools, government offices and companies",
+  "answer": "BLAS RAMOS is a resource speaker and training facilitator in the Philippines for government, academe and private sector audiences. His topics are leadership, career change, data literacy, coaching, teamwork and workplace culture.",
+  "facts": [
+    [
+      "For",
+      "Government, academe and private sector"
+    ],
+    [
+      "Delivery",
+      "In person, virtual or hybrid"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "Which topics can he cover?",
+      "blocks": [
+        {
+          "type": "cards",
+          "items": [
+            [
+              "The Dents of Leading",
+              "[Broken Parts of a Leader](/programs/the-dents-of-leading/). Swap costly habits for ones that win back trust, talent and targets."
+            ],
+            [
+              "Breaking the Barriers",
+              "[A 2-day team program](/programs/breaking-the-barriers/) on silos and limiting mindsets."
+            ],
+            [
+              "Making Sense of the Numbers",
+              "[Data literacy](/programs/making-sense-of-the-numbers/) for non-technical leaders."
+            ],
+            [
+              "Shifting Gears",
+              "[Starting Your Second Drive](/programs/shifting-gears/), for a career change or a career shift."
+            ],
+            [
+              "Coach the Coach",
+              "[For leaders](/programs/coach-the-coach/) whose job is to grow other leaders."
+            ],
+            [
+              "Laying the Bricks",
+              "[From Doing the Job to Building What Lasts](/programs/laying-the-bricks/), for teams that work hard but are not aligned."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who has he spoken for?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Organizations he has spoken for include Sun Life Philippines, San Miguel, the Department of Science and Technology (DOST), Angkas, Aljay Agro-Industrial Solutions, iParcelPlus and Nagali Properties. He has spoken to thousands of professionals."
+        },
+        {
+          "type": "p",
+          "text": "Sectors he has worked with include manufacturing, pharmacy, health and beauty, shared services centers, global support centers, fintech, logistics, and science and technology."
+        }
+      ]
+    },
+    {
+      "heading": "What should an invitation include?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Event name, date and venue, or the online platform",
+            "Who will attend, and how many",
+            "The theme, and what you want people to do after the talk",
+            "The time given to the speaker",
+            "The contact person"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What formats and lengths are available?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Format",
+            "Duration",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "Keynote",
+              "Set with the organizer",
+              "Conferences, summits, kick-offs"
+            ],
+            [
+              "Half-day workshop",
+              "4 hours",
+              "Management teams"
+            ],
+            [
+              "Full-day workshop",
+              "8 hours",
+              "Leadership cohorts"
+            ],
+            [
+              "2-day immersion",
+              "16 hours",
+              "Leadership programs and offsites"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In person, virtual or hybrid. Every session is built for your audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a resource speaker?",
+      "a": "A resource speaker is a person invited to share knowledge or experience on a topic at a seminar, training, class or conference."
+    },
+    {
+      "q": "Does BLAS RAMOS speak to schools and government offices?",
+      "a": "Yes. He speaks to government, academe and private sector audiences."
+    },
+    {
+      "q": "How do I invite him, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Invite BLAS RAMOS as resource speaker",
+    "text": "Send your event date, audience size and theme.",
+    "button": "Send an invitation"
+  }
+}

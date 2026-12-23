@@ -3,6 +3,7 @@
 
   /programs/<slug>/  tools/template.html + tools/programs/*.json
   /services/<slug>/  tools/template.html + tools/services/*.json
+  /speaker/<slug>/   tools/template.html + tools/speaker/*.json
   /diary/<slug>/     tools/template.html (header and footer) + tools/diary/*.json and *.html
   /diary/            list of all stories
 
@@ -113,6 +114,15 @@ def jsonld(page, url):
         dict({"@context": "https://schema.org"}, **PERSON),
         {
             "@context": "https://schema.org",
+            "@type": "Article",
+            "@id": url + "#article",
+            "headline": page["name"],
+            "description": page["description"],
+            "url": url,
+            "author": {"@id": PERSON["@id"]},
+            "dateModified": page["updated"],
+        } if "service_type" not in page else {
+            "@context": "https://schema.org",
             "@type": "Service",
             "@id": url + "#service",
             "name": page["name"],
@@ -141,6 +151,8 @@ KINDS = {
                  "see_all": "See all six programs"},
     "services": {"parent": "Services", "parent_url": "/#topics", "others_heading": "Other services",
                  "see_all": "See all services"},
+    "speaker": {"parent": "Speaking", "parent_url": "/#speaking", "others_heading": "More for organizers",
+                "see_all": "See all six programs"},
 }
 
 
@@ -330,13 +342,14 @@ def main():
     check = "--check" in sys.argv[1:]
     template = Template((ROOT / "tools/template.html").read_text(encoding="utf-8"))
     programs, services, stories = load("programs"), load("services"), load("diary")
+    speaker = load("speaker")
     home = (ROOT / "index.html").read_text(encoding="utf-8")
     select = re.search(r'<select id="contact_service".*?</select>', home, re.S)
     if not select:
         sys.exit("contact_service select not found in index.html")
     options = [unescape(v) for v in re.findall(r'<option value="([^"]*)"', select.group(0))]
     linked, out, urls = {}, {}, []
-    for kind, pages in (("programs", programs), ("services", services)):
+    for kind, pages in (("programs", programs), ("services", services), ("speaker", speaker)):
         for page in pages:
             path = "%s/%s" % (kind, page["slug"])
             if page["book_value"] not in options:
