@@ -2577,15 +2577,15 @@ function handleContactForm(e) {
   function val(n){ var el=form.querySelector('[name="'+n+'"]'); return el ? sanitize(el.value || '') : ''; }
   var body = encodeURIComponent(message + '\n\nFrom: ' + name + '\nEmail: ' + email + '\nOrganization: ' + val('contact_org') + '\nService: ' + val('contact_service') + '\nEvent date: ' + val('event_date') + '\nAudience size: ' + val('audience_size') + '\nEvent place: ' + val('event_place') + '\nDelivery: ' + val('event_format') + '\nSession length: ' + val('event_length'));
   var payload = {
-    _subject: 'Booking request from blasramos.com - ' + name,
-    name: name, email: email, message: message,
-    organization: val('contact_org'), service: val('contact_service'),
+    _subject: 'BLAS RAMOS | ' + (val('contact_service') || 'Booking request') + ' | ' + name + (val('contact_org') ? ' (' + val('contact_org') + ')' : ''),
+    name: name, email: email,
+    organization: val('contact_org') || 'Not given', interested_in: val('contact_service') || 'Booking request', message: message,
     event_date: val('event_date'), audience_size: val('audience_size'), delivery: val('event_format'), session_length: val('event_length'), event_place: val('event_place')
   };
   var btn = form.querySelector('button[type="submit"]'); if (btn) btn.disabled = true;
-  payload.access_key='5b9ac742-6b07-48b2-a9c2-1c6726c777d0'; payload.subject=payload._subject; payload.from_name=name; delete payload._subject;
+  payload.access_key='5b9ac742-6b07-48b2-a9c2-1c6726c777d0'; payload.subject=payload._subject; payload.from_name='BLAS RAMOS Website'; payload.replyto=email; delete payload._subject;
   fetch('https://api.web3forms.com/submit', {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify(payload)})
-    .then(function(r){ return r.json(); }).then(function(j){ if(!j.success) throw new Error('send failed'); window._contactSubmissions++; form.style.display='none'; document.getElementById('contact-error').style.display='none'; var ok=document.getElementById('contact-success'); ok.style.display='block'; ok.focus({preventScroll:true}); ok.scrollIntoView({block:'center'}); })
+    .then(function(r){ return r.json(); }).then(function(j){ if(!j.success) throw new Error('send failed'); window._contactSubmissions++; form.style.display='none'; document.getElementById('contact-error').style.display='none'; var ok=document.getElementById('contact-success'); ok.style.display='block'; document.getElementById('cs-title').textContent='Thank you, '+name.split(' ')[0]+'.'; ok.focus({preventScroll:true}); ok.scrollIntoView({block:'center'}); })
     .catch(function(){ if (btn) btn.disabled = false; var er=document.getElementById('contact-error'); document.getElementById('ce-mail').href='mailto:blas@optimapraxis.com?subject=' + subject + '&body=' + body; er.style.display='block'; er.scrollIntoView({block:'center'}); });
 }
 
@@ -3180,7 +3180,7 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
     <p style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;margin-bottom:0.5rem;">Get the next entry in your inbox.</p>
     <p style="font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(255,255,255,0.45);margin-bottom:2rem;">Raw. Unfiltered. No newsletter fluff. Just the next chapter: the falls, the builds and the rises, in leadership, speaking and life.</p>
     <form id="diary-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="return diarySubmit(event)" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto;">
-<input type="hidden" name="access_key" value="5b9ac742-6b07-48b2-a9c2-1c6726c777d0"><input type="hidden" name="subject" value="New Diary subscriber from blasramos.com">
+<input type="hidden" name="access_key" value="5b9ac742-6b07-48b2-a9c2-1c6726c777d0"><input type="hidden" name="subject" value="BLAS RAMOS | Diary subscriber">
       <input type="email" name="email" aria-label="Your email address" placeholder="your@email.com" required
         style="flex:1;min-width:220px;padding:0.9rem 1.25rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);color:#fff;font-family:'DM Sans',sans-serif;font-size:0.9rem;outline:none;">
       <input type="hidden" name="_subject" value="New Diary Subscriber">
@@ -3248,10 +3248,10 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
       <p class="section-subtitle">Tell us your date, place, audience and format. Fees are on request. Every session is built for your audience in a free pre-event call.</p>
     </div>
 
-      <div id="contact-success" role="status" tabindex="-1" style="outline:none;display:none; margin-top:2.5rem; padding:2rem; background:#fff; border:1px solid #E5DED3; text-align:center;">
-        <p id="cs-title" style="color:#0B1730; font-family:'Playfair Display',serif; font-size:1.2rem; font-style:italic; margin-bottom:0.75rem;">Thank you. Your request was received.</p>
-        <p id="cs-text" style="color:#33415C; font-size:0.9rem;">BLAS RAMOS will reply to your email. For anything urgent, write to <a href="mailto:blas@optimapraxis.com" style="color:#C8102E;">blas@optimapraxis.com</a>.</p>
-        <a href="#home" style="display:inline-block;margin-top:1.25rem;font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--red-soft);text-decoration:none;">&#8592; Back to top</a>
+      <div id="contact-success" role="status" tabindex="-1" style="outline:none;display:none;margin-top:2.5rem;padding:clamp(40px,6vw,72px) clamp(20px,4vw,48px);background:#fff;border:1px solid #E5DED3;border-top:3px solid #C8102E">
+        <p id="cs-title" class="ty-h">Thank you.</p>
+        <p id="cs-text">We have received your request and will reply to your email soon.</p>
+        <p class="ty-day">Have a nice day ahead!</p>
       </div>
       <div id="contact-error" role="alert" style="display:none; margin-top:1.5rem;padding:1rem 1.5rem;background:rgba(229,34,53,0.1);border:1px solid rgba(229,34,53,0.3);color:#8E1023;font-size:0.95rem;text-align:center;">
         Your request could not be sent. Your details are still below. Please try again, or <a id="ce-mail" href="mailto:blas@optimapraxis.com" style="color:#8E1023;font-weight:700;">send it by email to blas@optimapraxis.com</a>.
@@ -3584,7 +3584,7 @@ if (window.location.search.indexOf('contact=') > -1) {
 <script>
 function diarySubmit(e){e.preventDefault();var f=document.getElementById('diary-form'),m=document.getElementById('diary-msg'),b=f.querySelector('button[type=submit]');
 var em=f.querySelector('[name=email]').value.trim();if(!em)return false;b.disabled=true;m.style.color='#fff';m.textContent='Sending...';
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'5b9ac742-6b07-48b2-a9c2-1c6726c777d0',subject:'New Diary subscriber from blasramos.com',email:em,from_name:'Diary signup'})})
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'5b9ac742-6b07-48b2-a9c2-1c6726c777d0',subject:'BLAS RAMOS | Diary subscriber',email:em,from_name:'BLAS RAMOS Website'})})
 .then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;f.reset();m.style.color='#7CE3A0';m.textContent='Thank you. Your sign-up was received.';})
 .catch(function(){m.style.color='#FF6B7A';m.textContent='Could not sign you up. Please email blas@optimapraxis.com.';})
 .finally(function(){b.disabled=false;});return false;}

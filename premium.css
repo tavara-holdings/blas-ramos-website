@@ -158,3 +158,4 @@ blockquote.eight{background:none!important;border-radius:0!important;border-top:
 .nav-book-m{display:none}@media(max-width:1250px){.nav-book-m{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;margin-right:.6rem;padding:0 1.05rem;border-radius:4px;background:#C8102E;color:#fff!important;font:600 .95rem "DM Sans",sans-serif;text-decoration:none}}
 @media(min-width:1101px){.hero-stack .s1{left:11%}}
 @media(max-width:480px){.nav-logo-tagline{display:none}.nav-logo-name{white-space:nowrap}.nav-logo img{height:48px!important;width:auto!important}}
+#contact-success,#contact-success p{text-align:center!important}#contact-success p{color:#0B1730;font-size:1.0625rem;margin:0 auto 14px;max-width:none}#contact-success .ty-h{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);line-height:1.15;overflow-wrap:anywhere}#contact-success .ty-day{font-family:'Playfair Display',serif;font-size:1.45rem;line-height:1.3;margin:0}
