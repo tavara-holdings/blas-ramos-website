@@ -41,7 +41,7 @@ PERSON = {
 
 
 def book_url(page):
-    return "/?program=" + quote(page["book_value"]) + "#connect"
+    return "/#book=" + quote(page["book_value"])
 
 
 def rich(text, page):

@@ -13,6 +13,27 @@
       "permanent": true
     },
     {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "blas-ramos-website.vercel.app"
+        }
+      ],
+      "destination": "https://blasramos.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*/index.html",
+      "destination": "/:path*/",
+      "permanent": true
+    },
+    {
       "source": "/images/image_19.jpg",
       "destination": "/images/speaker/blas-ramos-speaker-outdoor-portrait.jpg",
       "permanent": true
