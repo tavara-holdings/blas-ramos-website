@@ -3183,7 +3183,7 @@ function goConnect() { document.getElementById('connect').scrollIntoView({behavi
   <div class="diary-sub" style="background:#0B1730;padding:3.5rem 4rem;text-align:center;">
     <p style="font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;margin-bottom:0.5rem;">Get the next entry in your inbox.</p>
     <p style="font-family:'DM Sans',sans-serif;font-size:0.9rem;color:rgba(255,255,255,0.45);margin-bottom:2rem;">Raw. Unfiltered. No newsletter fluff. Just the next chapter: the falls, the builds and the rises, in leadership, speaking and life.</p>
-    <form id="diary-form" action="https://api.web3forms.com/submit" method="POST" onsubmit="return diarySubmit(event)" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto;">
+    <form id="diary-form" action="https://api.web3forms.com/submit" method="POST" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;max-width:480px;margin:0 auto;">
 <input type="hidden" name="access_key" value="5b9ac742-6b07-48b2-a9c2-1c6726c777d0"><input type="hidden" name="subject" value="BLAS RAMOS | Diary subscriber">
       <input type="email" name="email" aria-label="Your email address" placeholder="your@email.com" required
         style="flex:1;min-width:220px;padding:0.9rem 1.25rem;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);color:#fff;font-family:'DM Sans',sans-serif;font-size:0.9rem;outline:none;">
@@ -3585,14 +3585,7 @@ if (window.location.search.indexOf('contact=') > -1) {
 </script>
 
 
-<script>
-function diarySubmit(e){e.preventDefault();var f=document.getElementById('diary-form'),m=document.getElementById('diary-msg'),b=f.querySelector('button[type=submit]');
-var em=f.querySelector('[name=email]').value.trim();if(!em)return false;b.disabled=true;m.style.color='#fff';m.textContent='Sending...';
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({access_key:'5b9ac742-6b07-48b2-a9c2-1c6726c777d0',subject:'BLAS RAMOS | Diary subscriber',email:em,from_name:'BLAS RAMOS Website'})})
-.then(function(r){return r.json()}).then(function(j){if(!j.success)throw 0;f.reset();m.style.color='#7CE3A0';m.textContent='Thank you. Your sign-up was received.';})
-.catch(function(){m.style.color='#FF6B7A';m.textContent='Could not sign you up. Please email blas@optimapraxis.com.';})
-.finally(function(){b.disabled=false;});return false;}
-</script><script src="/amos.js" defer></script>
+<script src="/diary/diary.js" defer></script><script src="/amos.js" defer></script>
 <script src="/premium.js" defer></script>
 </body>
 </html>
