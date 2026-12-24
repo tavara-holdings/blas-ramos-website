@@ -2590,11 +2590,16 @@ function handleContactForm(e) {
 }
 
 function pick(v) { var x = document.getElementById('contact_service'); if (x) x.value = v; }
-// ?program=<option value> preselects the booking form; anything but an exact match is ignored
-document.addEventListener('DOMContentLoaded', function() {
-  var v = new URLSearchParams(location.search).get('program'), x = document.getElementById('contact_service');
+// #book=<option value> (or the older ?program=) preselects the booking form; anything but an exact match is ignored
+function preselect(jump) {
+  var h = location.hash.match(/^#book=(.+)$/), v = new URLSearchParams(location.search).get('program'), x = document.getElementById('contact_service');
+  if (h) { try { v = decodeURIComponent(h[1]); } catch (e) { v = ''; } }
   if (v && x && Array.prototype.some.call(x.options, function(o) { return o.value === v; })) pick(v);
-});
+  if (h && jump) document.getElementById('connect').scrollIntoView();
+}
+document.addEventListener('DOMContentLoaded', function() { preselect(true); });
+window.addEventListener('load', function() { preselect(true); });
+window.addEventListener('hashchange', function() { preselect(true); });
 function goConnect() { document.getElementById('connect').scrollIntoView({behavior:'smooth'}); }
 </script>
 

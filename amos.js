@@ -4,7 +4,7 @@
   if (document.getElementById('amos')) return;
   var MAIL = 'blas@optimapraxis.com';
   var BOOK = ['Book BLAS RAMOS', '/#connect'], PDF = ['Speaker Profile (PDF)', '/downloads/BLAS-RAMOS-Speaker-Profile.pdf'];
-  function book(p) { return ['Book this program', '/?program=' + encodeURIComponent(p) + '#connect']; }
+  function book(p) { return ['Book this program', '/#book=' + encodeURIComponent(p)]; }
   // k: words to match. a: answer, taken from the live site. l: links. n: next topics.
   var A = {
     programs: { t: 'Find a program', k: 'program programs topic topics talk talks offer training trainings workshop seminar', a: 'What is happening in your team? Pick the one that sounds closest.', n: ['dents', 'barriers', 'numbers', 'coach', 'gears', 'bricks'] },
