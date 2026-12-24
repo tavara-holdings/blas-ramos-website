@@ -40,8 +40,9 @@ async function resend(method, path, body) {
     body: body ? JSON.stringify(body) : undefined
   });
   const data = await r.json().catch(() => ({}));
-  if (!r.ok && r.status !== 404) throw new Error('resend ' + method + ' ' + r.status + ' ' + (data.name || ''));
-  return r.status === 404 ? null : data;
+  if (r.status === 404 && (method === 'GET' || method === 'PATCH')) return null; // not on file; a failed add must never look like success
+  if (!r.ok) throw new Error('resend ' + method + ' ' + r.status + ' ' + (data.name || ''));
+  return data;
 }
 const unsubLink = (email) => SITE + '/api/diary/?u=' + encodeURIComponent(email) + '&t=' + sign(email);
 
