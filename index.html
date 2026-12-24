@@ -2591,15 +2591,14 @@ function handleContactForm(e) {
 
 function pick(v) { var x = document.getElementById('contact_service'); if (x) x.value = v; }
 // #book=<option value> (or the older ?program=) preselects the booking form; anything but an exact match is ignored
-function preselect(jump) {
-  var h = location.hash.match(/^#book=(.+)$/), v = new URLSearchParams(location.search).get('program'), x = document.getElementById('contact_service');
-  if (h) { try { v = decodeURIComponent(h[1]); } catch (e) { v = ''; } }
-  if (v && x && Array.prototype.some.call(x.options, function(o) { return o.value === v; })) pick(v);
-  if (h && jump) document.getElementById('connect').scrollIntoView();
+var bookPick = new URLSearchParams(location.search).get('program');
+function preselect() {
+  var h = location.hash.match(/^#book=(.+)$/), x = document.getElementById('contact_service');
+  if (h) { try { bookPick = decodeURIComponent(h[1]); } catch (e) { bookPick = ''; } location.replace('#connect'); }
+  if (bookPick && x && Array.prototype.some.call(x.options, function(o) { return o.value === bookPick; })) { pick(bookPick); bookPick = ''; }
 }
-document.addEventListener('DOMContentLoaded', function() { preselect(true); });
-window.addEventListener('load', function() { preselect(true); });
-window.addEventListener('hashchange', function() { preselect(true); });
+document.addEventListener('DOMContentLoaded', preselect);
+window.addEventListener('hashchange', preselect);
 function goConnect() { document.getElementById('connect').scrollIntoView({behavior:'smooth'}); }
 </script>
 
