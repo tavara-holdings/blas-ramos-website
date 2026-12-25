@@ -1,0 +1,150 @@
+{
+  "order": 2,
+  "slug": "digital-transformation-ai-speaker-philippines",
+  "share_image": {
+    "path": "/images/speaker/og-blas-ramos-leadership-speaker.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "BLAS RAMOS, Leadership Speaker, The Dents of Leading",
+    "card": "summary_large_image"
+  },
+  "updated": "2026-12-24",
+  "kicker": "Speaker",
+  "name": "Digital Transformation and AI Speaker in the Philippines",
+  "tagline": "BLAS RAMOS",
+  "topic": "Talks on leading people through technology change",
+  "book_value": "Something else",
+  "title": "Digital Transformation & AI Speaker Philippines · BLAS RAMOS",
+  "description": "BLAS RAMOS speaks on leading people through digital transformation and AI. 20+ years in enterprise transformation and founder of 8 live platforms.",
+  "service_type": "Digital transformation and AI speaking",
+  "audience": "Leaders and teams going through technology change",
+  "answer": "BLAS RAMOS is a Philippines-based speaker on leading people through digital transformation and AI. He brings 20+ years of enterprise transformation across APAC and global markets, and he is the founder of 8 live platforms.",
+  "facts": [
+    [
+      "For",
+      "Leaders and teams going through technology change"
+    ],
+    [
+      "Delivery",
+      "In person, virtual or hybrid"
+    ],
+    [
+      "Fees",
+      "On request"
+    ]
+  ],
+  "sections": [
+    {
+      "heading": "What is his experience in digital transformation?",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Embedded automation that cut deployment cycles by 40%",
+            "Raised SLA compliance from 75% to 95%",
+            "US$1.0M+ in annual savings from consolidating global service delivery into a Philippines hub",
+            "Sustained cost optimization of 25-30%"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is his experience in AI?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "He has led the implementation and adoption of AI in business operations, with KPIs to measure its impact."
+        },
+        {
+          "type": "p",
+          "text": "He is also a builder: 8 live platforms in 8 months, with zero outside investors."
+        }
+      ]
+    },
+    {
+      "heading": "What can the talk cover?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The session is shaped around your audience in a free pre-event call. It can draw on:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Leading people through technology change",
+            "AI in day-to-day business operations",
+            "Reading the numbers behind a decision, from [Making Sense of the Numbers](/programs/making-sense-of-the-numbers/)",
+            "The leadership habits that slow a team down, from [The Dents of Leading](/programs/the-dents-of-leading/)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who has he spoken for?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Organizations he has spoken for include Sun Life Philippines, San Miguel, the Department of Science and Technology (DOST), Angkas, Aljay Agro-Industrial Solutions, iParcelPlus and Nagali Properties. He has spoken to thousands of professionals."
+        }
+      ]
+    },
+    {
+      "heading": "What formats and lengths are available?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Format",
+            "Duration",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "Keynote",
+              "Set with the organizer",
+              "Conferences, summits, kick-offs"
+            ],
+            [
+              "Half-day workshop",
+              "4 hours",
+              "Management teams"
+            ],
+            [
+              "Full-day workshop",
+              "8 hours",
+              "Leadership cohorts"
+            ],
+            [
+              "2-day immersion",
+              "16 hours",
+              "Leadership programs and offsites"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In person, virtual or hybrid. Every session is built for your audience in a free pre-event call."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who speaks on digital transformation and AI in the Philippines?",
+      "a": "BLAS RAMOS, a Philippines-based speaker with 20+ years in enterprise transformation and founder of 8 live platforms."
+    },
+    {
+      "q": "Is the talk technical?",
+      "a": "No. It is for leaders and teams going through technology change. The focus is agreed in the free pre-event call."
+    },
+    {
+      "q": "How do I book this talk, and what does it cost?",
+      "a": "Use the [booking form]({book}) or email [blas@optimapraxis.com](mailto:blas@optimapraxis.com) with your event date, audience size and format. Fees are on request."
+    }
+  ],
+  "cta": {
+    "heading": "Book a digital transformation and AI talk",
+    "text": "Send your event date, audience and what is changing in your organization.",
+    "button": "Ask about this talk"
+  }
+}

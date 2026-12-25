@@ -49,7 +49,7 @@ export async function POST(request) {
     const body = await request.json();
     messages = clean(body.messages);
     // only a real page of this site is passed on, never free text
-    if (/^\/(programs|services|diary)\/[a-z0-9-]{1,60}\/$/.test(body.page) && knowledge.includes(body.page)) page = body.page;
+    if (/^\/(programs|services|diary|speaker)\/[a-z0-9-]{1,60}\/$/.test(body.page) && knowledge.includes(body.page)) page = body.page;
   } catch { messages = null; }
   if (!messages) return json({ error: 'request' }, 400);
 
