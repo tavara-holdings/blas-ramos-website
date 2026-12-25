@@ -8,7 +8,8 @@ meta_file = next(f for f in sorted(folder.glob("*.json")) if json.loads(f.read_t
 meta = json.loads(meta_file.read_text(encoding="utf-8"))
 body = meta_file.with_suffix(".html").read_text(encoding="utf-8").split("<!-- body -->")[-1]
 body = re.sub(r"<!--.*?-->|<(script|style|svg|video)\b.*?</\1>", "", body, flags=re.S)
-body = re.sub(r'\s(?:style|class|id|download|loading|decoding|fetchpriority|width|height|aria-[a-z]+)(?:="[^"]*")?(?=[\s>])', "", body)
+DROP = r'\s(?:style|class|id|download|loading|decoding|fetchpriority|width|height|aria-[a-z]+)(?:="[^"]*")?(?=[\s>/])'
+body = re.sub(r"<[a-z][^>]*>", lambda m: re.sub(DROP, "", m[0]), body)  # inside tags only, never in the story's words
 body = re.sub(r'(href|src)="(/|#)', lambda m: f'{m[1]}="{SITE}/' + ("#" if m[2] == "#" else ""), body)
 LOOK = {"p": "margin:0 0 18px;font-size:16px;line-height:1.65;color:#22303c", "a": "color:#C8102E;font-weight:bold",
         "li": "margin:0 0 8px;font-size:16px;line-height:1.6;color:#22303c", "img": "max-width:100%;height:auto;border-radius:8px",
