@@ -142,6 +142,6 @@ h1{font-size:clamp(2.5rem,6vw,4.25rem);font-weight:700;line-height:1.08;margin-b
 .hero-photo{margin-top:0}
 .band{padding-top:4.5rem;padding-bottom:4.5rem}
 .site-footer{padding-top:4rem}
-.footer-top{grid-template-columns:1.5fr .8fr 1.1fr 1.1fr;gap:3rem}
+.footer-top{grid-template-columns:1.4fr .65fr 1.1fr 1.1fr 1.15fr;gap:2.25rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

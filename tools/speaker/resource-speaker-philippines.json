@@ -8,7 +8,7 @@
     "alt": "BLAS RAMOS, Leadership Speaker, The Dents of Leading",
     "card": "summary_large_image"
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "kicker": "Speaker",
   "name": "Resource Speaker in the Philippines",
   "tagline": "BLAS RAMOS",
@@ -35,49 +35,49 @@
   ],
   "sections": [
     {
-      "heading": "Which topics can he cover?",
+      "heading": "What can he share with students and alumni?",
       "blocks": [
         {
-          "type": "cards",
+          "type": "p",
+          "text": "He started as a taxi driver, studied Computer Engineering at MAPUA University, and went on to lead transformation across APAC and global markets. That road is the lesson."
+        },
+        {
+          "type": "list",
           "items": [
-            [
-              "The Dents of Leading",
-              "[Broken Parts of a Leader](/programs/the-dents-of-leading/). Swap costly habits for ones that win back trust, talent and targets."
-            ],
-            [
-              "Breaking the Barriers",
-              "[A 2-day team program](/programs/breaking-the-barriers/) on silos and limiting mindsets."
-            ],
-            [
-              "Making Sense of the Numbers",
-              "[Data literacy](/programs/making-sense-of-the-numbers/) for non-technical leaders."
-            ],
-            [
-              "Shifting Gears",
-              "[Starting Your Second Drive](/programs/shifting-gears/), for a career change or a career shift."
-            ],
-            [
-              "Coach the Coach",
-              "[For leaders](/programs/coach-the-coach/) whose job is to grow other leaders."
-            ],
-            [
-              "Laying the Bricks",
-              "[From Doing the Job to Building What Lasts](/programs/laying-the-bricks/), for teams that work hard but are not aligned."
-            ]
+            "Choosing or changing a career, from [Shifting Gears](/programs/shifting-gears/)",
+            "Reading data without a technical background, from [Making Sense of the Numbers](/programs/making-sense-of-the-numbers/)",
+            "Leading for the first time, from [The Dents of Leading](/programs/the-dents-of-leading/)"
           ]
         }
       ]
     },
     {
-      "heading": "Who has he spoken for?",
+      "heading": "What can he bring to a government office?",
       "blocks": [
         {
           "type": "p",
-          "text": "Organizations he has spoken for include Sun Life Philippines, San Miguel, the Department of Science and Technology (DOST), Angkas, Aljay Agro-Industrial Solutions, iParcelPlus and Nagali Properties. He has spoken to thousands of professionals."
+          "text": "He has conducted trainings for government institutions, and the Department of Science and Technology (DOST) is among the organizations he has spoken for."
         },
+        {
+          "type": "list",
+          "items": [
+            "Working across divisions instead of in silos, from [Breaking the Barriers](/programs/breaking-the-barriers/)",
+            "Supervisors who develop their own people, from [Coach the Coach](/programs/coach-the-coach/)",
+            "Using numbers in everyday decisions, from [Making Sense of the Numbers](/programs/making-sense-of-the-numbers/)"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What about company learning sessions?",
+      "blocks": [
         {
           "type": "p",
           "text": "Sectors he has worked with include manufacturing, pharmacy, health and beauty, shared services centers, global support centers, fintech, logistics, and science and technology."
+        },
+        {
+          "type": "p",
+          "text": "For a team that is busy but pulling in different directions, [Laying the Bricks](/programs/laying-the-bricks/) fits a learning day. For a leaders' event, see his [leadership keynote page](/speaker/leadership-keynote-speaker-philippines/)."
         }
       ]
     },
@@ -97,41 +97,11 @@
       ]
     },
     {
-      "heading": "What formats and lengths are available?",
+      "heading": "How long can the session be?",
       "blocks": [
         {
-          "type": "table",
-          "head": [
-            "Format",
-            "Duration",
-            "Best for"
-          ],
-          "rows": [
-            [
-              "Keynote",
-              "Set with the organizer",
-              "Conferences, summits, kick-offs"
-            ],
-            [
-              "Half-day workshop",
-              "4 hours",
-              "Management teams"
-            ],
-            [
-              "Full-day workshop",
-              "8 hours",
-              "Leadership cohorts"
-            ],
-            [
-              "2-day immersion",
-              "16 hours",
-              "Leadership programs and offsites"
-            ]
-          ]
-        },
-        {
           "type": "p",
-          "text": "In person, virtual or hybrid. Every session is built for your audience in a free pre-event call."
+          "text": "Tell him the slot in your program and he prepares for it, whether that is one part of a seminar or a workshop of half a day, a full day or two days. He can join on site or online."
         }
       ]
     }
